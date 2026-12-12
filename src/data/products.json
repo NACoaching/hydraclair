@@ -1,0 +1,1186 @@
+[
+  {
+    "slug": "waterdrop-g3p600",
+    "name": "Waterdrop G3P600 Système d'Osmose Inverse, Robinet LED Intelligent, 600 GPD",
+    "shortName": "Waterdrop G3P600 (600 GPD)",
+    "brand": "Waterdrop",
+    "categorySlug": "osmoseurs-sous-evier",
+    "roleBadge": "Meilleur choix global",
+    "budgetRange": "Entre 350 € et 580 €",
+    "budgetTier": "eleve",
+    "installationType": "sous-evier",
+    "amazonUrl": "https://link.amazon/B01zdWxfd",
+    "image": "/images/osmoseur-flux-direct.webp",
+    "imageAlt": "Osmoseur sous-évier sans réservoir Waterdrop G3P600 avec robinet LED dédié",
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "seoTitle": "Waterdrop G3P600 : avis technique osmoseur 600 GPD sans cuve",
+    "seoDescription": "Fiche technique du Waterdrop G3P600 : débit 600 GPD, ratio eau pure/rejet 2:1, certifications NSF 42/53/58/372 et robinet LED intelligent.",
+    "shortSummary": "Un osmoseur sous-évier sans réservoir certifié NSF 42, 53, 58 et 372, équilibré entre débit rapide (600 GPD), compacité et suivi TDS au robinet.",
+    "keyStrengths": [
+      "Certifications NSF/ANSI 42, 53, 58 et 372 vérifiées",
+      "Conception sans réservoir avec ratio eau pure/rejet de 2:1"
+    ],
+    "cardSpecs": [
+      "Débit : 600 GPD (flux direct)",
+      "Robinet LED avec affichage TDS"
+    ],
+    "keyMetrics": [
+      {
+        "label": "Débit nominal",
+        "value": "600 GPD",
+        "detail": "Flux direct sans réservoir"
+      },
+      {
+        "label": "Ratio eau pure/rejet",
+        "value": "2:1",
+        "detail": "2 verres filtrés pour 1 rejeté"
+      },
+      {
+        "label": "Certifications",
+        "value": "NSF 42/53/58/372",
+        "detail": "Normes osmose et sans plomb"
+      },
+      {
+        "label": "Suivi qualité",
+        "value": "Robinet LED",
+        "detail": "Lecture TDS et état filtres"
+      }
+    ],
+    "pros": [
+      "Quadruple certification NSF/ANSI (42, 53, 58 et 372) couvrant l'osmose inverse et l'absence de plomb",
+      "Format sans réservoir qui libère l'essentiel du placard sous l'évier",
+      "Robinet dédié à écran LED affichant le niveau de TDS et le rappel de remplacement des cartouches",
+      "Ratio 2:1 nettement plus sobre en eau que les anciens osmoseurs à cuve"
+    ],
+    "cons": [
+      "Nécessite une prise électrique sous l'évier et le perçage pour le robinet dédié (sauf mitigeur 3 voies)",
+      "Cartouches propriétaires Waterdrop à intégrer dans le budget annuel",
+      "Un peu moins rapide et sobre que le G3P800 sur les très gros usages familiaux"
+    ],
+    "chooseIf": [
+      "Vous êtes propriétaire (ou autorisé à installer un robinet dédié) et voulez une filtration très fine sans cuve encombrante",
+      "Vous cherchez un osmoseur certifié NSF 58 avec contrôle visuel direct du TDS"
+    ],
+    "avoidIf": [
+      "Vous n'avez aucune prise secteur accessible sous l'évier de la cuisine",
+      "Vous êtes locataire sans possibilité de percer le plan de travail ni de remplacer le mitigeur"
+    ],
+    "technicalAnalysis": [
+      "Le Waterdrop G3P600 s'est imposé comme une référence parmi les osmoseurs sans réservoir grâce à son architecture à trois cartouches frontales (CB, CF et membrane RO) accessibles en façade. L'absence de cuve pressurisée évite le stockage prolongé de l'eau filtrée tout en divisant nettement l'encombrement dans un meuble sous-évier standard.",
+      "Sur le plan technique, sa fiche combine un débit de 600 GPD, un ratio eau pure/rejet de 2:1 et quatre certifications NSF/ANSI (42, 53, 58 et 372). Le robinet intelligent fourni affiche directement la valeur TDS en sortie et signale par voyant l'usure des cartouches, ce qui simplifie la maintenance sur plusieurs années."
+    ],
+    "specsTable": [
+      { "label": "Technologie", "value": "Osmose inverse sous-évier sans réservoir (flux direct)" },
+      { "label": "Débit annoncé", "value": "600 GPD" },
+      { "label": "Ratio eau pure / eau rejetée", "value": "2:1" },
+      { "label": "Certifications", "value": "NSF/ANSI 42, 53, 58 et 372" },
+      { "label": "Interface", "value": "Robinet dédié avec écran LED (affichage TDS)" },
+      { "label": "Alimentation électrique", "value": "Requise sous l'évier" },
+      { "label": "Budget indicatif", "value": "Entre 350 € et 580 €" }
+    ],
+    "idealProfile": "Foyer de 2 à 4 personnes en maison ou appartement en propriété souhaitant remplacer durablement l'eau en bouteille avec un système compact et certifié.",
+    "authorSynthesis": "Si vous hésitez entre un osmoseur d'entrée de gamme et le très haut débit, le G3P600 offre le point d'équilibre le plus rationnel : des certifications NSF complètes, un débit déjà très fluide et un budget plus contenu que la version 800 GPD.",
+    "relatedGuideSlug": "meilleur-osmoseur-sous-evier-sans-reservoir",
+    "relatedGuideTitle": "Meilleur osmoseur sous-évier sans réservoir : comparatif complet",
+    "faqs": [
+      {
+        "question": "Que signifient les certifications NSF 58 et 372 du Waterdrop G3P600 ?",
+        "answer": "La norme NSF/ANSI 58 encadre spécifiquement les systèmes d'osmose inverse et la réduction des solides dissous (TDS), tandis que la norme 372 garantit des matériaux en contact avec l'eau conformes aux exigences sans plomb."
+      },
+      {
+        "question": "Comment se changent les cartouches sur le G3P600 ?",
+        "answer": "Les trois cartouches (CB, CF et RO) sont accessibles directement en façade de l'unité et utilisent un verrouillage rotatif quart de tour sans outil lourd."
+      },
+      {
+        "question": "Le robinet LED du G3P600 fonctionne-t-il sans pile ?",
+        "answer": "Le robinet dédié est relié électriquement au bloc principal sous l'évier ; il n'exige donc pas de remplacement régulier de piles pour l'affichage TDS."
+      }
+    ]
+  },
+  {
+    "slug": "waterdrop-g3p800",
+    "name": "Waterdrop G3P800 Osmoseur Inverse, 800 GPD à Débit Rapide",
+    "shortName": "Waterdrop G3P800 (800 GPD)",
+    "brand": "Waterdrop",
+    "categorySlug": "osmoseurs-sous-evier",
+    "roleBadge": "Meilleur haut débit",
+    "budgetRange": "Entre 750 € et 850 €",
+    "budgetTier": "eleve",
+    "installationType": "sous-evier",
+    "amazonUrl": "https://link.amazon/B0hgHQQeG",
+    "image": "/images/osmoseur-haut-debit.webp",
+    "imageAlt": "Osmoseur sous-évier haut débit Waterdrop G3P800 800 GPD dans une cuisine contemporaine",
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "seoTitle": "Waterdrop G3P800 : avis technique osmoseur 800 GPD ratio 3:1",
+    "seoDescription": "Analyse du Waterdrop G3P800 : débit rapide 800 GPD, ratio eau pure/rejet 3:1, certifications NSF 42/53/58/372 et robinet LED intelligent.",
+    "shortSummary": "La version grand débit 800 GPD de Waterdrop, avec un ratio eau pure/rejet porté à 3:1 et un robinet LED intelligent pour les foyers nombreux.",
+    "keyStrengths": [
+      "Débit rapide 800 GPD pour remplir carafes et casseroles sans attente",
+      "Ratio eau pure/rejet optimisé à 3:1 et quadruple certification NSF"
+    ],
+    "cardSpecs": [
+      "Débit : 800 GPD (flux direct)",
+      "Ratio eau pure/rejet : 3:1"
+    ],
+    "keyMetrics": [
+      {
+        "label": "Débit nominal",
+        "value": "800 GPD",
+        "detail": "Remplissage très rapide"
+      },
+      {
+        "label": "Ratio eau pure/rejet",
+        "value": "3:1",
+        "detail": "3 verres filtrés pour 1 rejeté"
+      },
+      {
+        "label": "Certifications",
+        "value": "NSF 42/53/58/372",
+        "detail": "Osmose inverse et sans plomb"
+      },
+      {
+        "label": "Format",
+        "value": "Sans réservoir",
+        "detail": "Avec robinet LED intelligent"
+      }
+    ],
+    "pros": [
+      "Débit de 800 GPD particulièrement confortable pour cuisiner et remplir des carafes familiales",
+      "Ratio 3:1 qui réduit nettement le volume d'eau envoyé à l'évacuation par rapport au 2:1",
+      "Mêmes certifications NSF/ANSI 42, 53, 58 et 372 que le G3P600",
+      "Robinet LED intelligent permettant de suivre le TDS à chaque tirage"
+    ],
+    "cons": [
+      "Budget d'acquisition sensiblement supérieur au G3P600",
+      "Exige une alimentation électrique sous évier et une évacuation pour le rejet",
+      "Surdimensionné pour une personne seule qui ne filtre que 2 litres par jour"
+    ],
+    "chooseIf": [
+      "Vous êtes une famille de 4 personnes ou plus et utilisez aussi l'eau osmosée pour la cuisine (soupes, pâtes, bouilloire)",
+      "Vous souhaitez le ratio eau pure/rejet le plus sobre de la gamme G3 (3:1)"
+    ],
+    "avoidIf": [
+      "Vous cherchez avant tout le meilleur rapport équipement/budget : le G3P600 suffit largement à 2 ou 3 personnes",
+      "Votre meuble sous évier ne dispose pas d'une prise de courant"
+    ],
+    "technicalAnalysis": [
+      "Le Waterdrop G3P800 reprend l'architecture compacte sans réservoir du G3P600 mais pousse deux curseurs clés : le débit passe de 600 à 800 GPD, et le rendement eau pure/rejet grimpe à 3:1. Sur une utilisation familiale intensive, la différence se ressent autant sur la vitesse de remplissage d'une carafe d'un litre que sur la sobriété hydrique.",
+      "Les certifications NSF 42, 53, 58 et 372 restent au rendez-vous, tout comme le robinet LED affichant le TDS en direct. L'investissement initial plus élevé ne se justifie pleinement que si le volume quotidien d'eau filtrée est conséquent."
+    ],
+    "specsTable": [
+      { "label": "Technologie", "value": "Osmose inverse sous-évier sans réservoir" },
+      { "label": "Débit annoncé", "value": "800 GPD" },
+      { "label": "Ratio eau pure / eau rejetée", "value": "3:1" },
+      { "label": "Certifications", "value": "NSF/ANSI 42, 53, 58 et 372" },
+      { "label": "Affichage", "value": "Robinet LED intelligent (TDS et statut filtres)" },
+      { "label": "Alimentation électrique", "value": "Requise sous l'évier" },
+      { "label": "Budget indicatif", "value": "Entre 750 € et 850 €" }
+    ],
+    "idealProfile": "Famille nombreuse ou amateurs de cuisine et café/thé utilisant plusieurs litres d'eau faiblement minéralisée chaque jour.",
+    "authorSynthesis": "Le G3P800 brille par son ratio 3:1 et son confort de débit. Si le budget ne bloque pas et que vous tirez beaucoup d'eau au quotidien, c'est l'évolution la plus aboutie du G3P600.",
+    "relatedGuideSlug": "waterdrop-g3p600-vs-g3p800",
+    "relatedGuideTitle": "Waterdrop G3P600 vs G3P800 : lequel choisir selon votre foyer ?",
+    "faqs": [
+      {
+        "question": "Le ratio 3:1 du G3P800 fait-il une vraie différence sur la facture d'eau ?",
+        "answer": "Par rapport à un ancien osmoseur 1:3, l'économie est très importante ; face au G3P600 (2:1), le gain est plus mesuré mais réel pour les foyers qui filtrent plus de 10 litres par jour."
+      },
+      {
+        "question": "Le G3P800 nécessite-t-il un réducteur de pression ?",
+        "answer": "Si la pression de votre réseau domestique dépasse les seuils standards d'une installation sanitaire (souvent au-delà de 4 à 5 bars), un réducteur de pression en amont protège durablement la pompe et les raccords."
+      },
+      {
+        "question": "Peut-on raccorder le G3P800 à un réfrigérateur américain ?",
+        "answer": "Un raccordement vers un distributeur de réfrigérateur demande généralement un kit d'extension adapté et une vérification de la pression minimale exigée par l'électrovanne du frigo."
+      }
+    ]
+  },
+  {
+    "slug": "waterdrop-g2mro-cartouche",
+    "name": "Waterdrop G2MRO Filtre pour Système RO G2 400 GPD",
+    "shortName": "Cartouche Waterdrop G2MRO",
+    "brand": "Waterdrop",
+    "categorySlug": "osmoseurs-sous-evier",
+    "roleBadge": "Cartouche RO longue durée",
+    "budgetRange": "Entre 80 € et 100 €",
+    "budgetTier": "moyen",
+    "installationType": "cartouche",
+    "amazonUrl": "https://link.amazon/B0c014u6L",
+    "image": "/images/cartouche-osmose.webp",
+    "imageAlt": "Cartouche de remplacement d'osmose inverse Waterdrop G2MRO sur surface minérale claire",
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "seoTitle": "Waterdrop G2MRO : fiche technique cartouche RO 400 GPD (2 ans)",
+    "seoDescription": "Tout savoir sur la cartouche Waterdrop G2MRO pour système G2 400 GPD : membrane 0,0001 µm, durée 2 ans, réduction TDS > 90 % et pose en 3 secondes.",
+    "shortSummary": "Cartouche de remplacement officielle à membrane 0,0001 µm conçue pour les systèmes d'osmose inverse Waterdrop G2 400 GPD, avec une durée annoncée de 2 ans.",
+    "keyStrengths": [
+      "Membrane d'osmose inverse à 0,0001 µm annoncée pour 2 ans d'utilisation",
+      "Remplacement annoncé en 3 secondes sans outil ni démontage complexe"
+    ],
+    "cardSpecs": [
+      "Compatibilité : Système RO G2 400 GPD",
+      "Durée annoncée : 2 ans"
+    ],
+    "keyMetrics": [
+      {
+        "label": "Finesse membrane",
+        "value": "0,0001 µm",
+        "detail": "Filtration par osmose inverse"
+      },
+      {
+        "label": "Durée annoncée",
+        "value": "2 ans",
+        "detail": "Selon qualité d'eau locale"
+      },
+      {
+        "label": "Réduction TDS",
+        "value": "> 90 %",
+        "detail": "Donnée fabricant fiche G2MRO"
+      },
+      {
+        "label": "Montage",
+        "value": "3 secondes",
+        "detail": "Sans outil ni démontage"
+      }
+    ],
+    "pros": [
+      "Durée de vie de 2 ans qui lisse le coût annuel d'entretien d'un système G2",
+      "Changement quart de tour très rapide sans avoir à démonter la plomberie",
+      "Membrane 0,0001 µm dédiée à la réduction des solides dissous (TDS > 90 %)",
+      "Pièce dédiée évitant les fuites liées aux adaptables approximatifs"
+    ],
+    "cons": [
+      "Ne fonctionne pas seule : c'est uniquement une cartouche de recharge pour l'osmoseur Waterdrop G2 400 GPD",
+      "Non compatible avec les séries G3P600 ou G3P800",
+      "Coût unitaire à anticiper tous les 24 mois dans le calcul du budget sur 3 ans"
+    ],
+    "chooseIf": [
+      "Vous possédez déjà un osmoseur Waterdrop G2 400 GPD et arrivez à l'échéance de remplacement de la membrane RO",
+      "Vous calculez le coût réel sur 3 ans avant d'investir dans un système Waterdrop série G2"
+    ],
+    "avoidIf": [
+      "Vous cherchez un osmoseur complet prêt à installer sous l'évier",
+      "Vous possédez un G3P600 ou un G3P800 (qui utilisent leurs propres cartouches RO)"
+    ],
+    "technicalAnalysis": [
+      "Intégrer une cartouche de remplacement dans notre comparatif répond directement à notre méthodologie HydraClair : un système sous-évier ne se juge jamais sans le prix et la disponibilité de ses consommables. La Waterdrop G2MRO est la membrane RO officielle destinée au système sous-évier Waterdrop G2 400 GPD.",
+      "Sa membrane à 0,0001 µm vise une réduction supérieure à 90 % du TDS sur une durée annoncée de 2 ans. Le système de verrouillage sans outil permet de remplacer la cartouche en quelques secondes, puis de lancer un simple cycle de rinçage avant de consommer l'eau."
+    ],
+    "specsTable": [
+      { "label": "Type de produit", "value": "Cartouche de remplacement (membrane RO uniquement)" },
+      { "label": "Compatibilité", "value": "Système d'osmose inverse Waterdrop G2 400 GPD" },
+      { "label": "Seuil de filtration", "value": "0,0001 µm" },
+      { "label": "Réduction TDS annoncée", "value": "Plus de 90 %" },
+      { "label": "Durée de vie indicative", "value": "Jusqu'à 2 ans" },
+      { "label": "Système de pose", "value": "Verrouillage rapide sans outil (3 secondes)" },
+      { "label": "Budget indicatif", "value": "Entre 80 € et 100 €" }
+    ],
+    "idealProfile": "Propriétaires d'un osmoseur Waterdrop G2 400 GPD arrivant à l'échéance des 24 mois ou acheteurs vérifiant le coût de maintenance avant achat.",
+    "authorSynthesis": "Une cartouche chère à l'achat unitaire mais raisonnable ramenée au mois puisqu'elle tient 2 ans. Attention à bien vérifier la référence exacte de votre bloc Waterdrop (G2 400 GPD) avant de commander.",
+    "relatedGuideSlug": "meilleur-osmoseur-sous-evier-sans-reservoir",
+    "relatedGuideTitle": "Meilleur osmoseur sous-évier sans réservoir : comparatif complet",
+    "faqs": [
+      {
+        "question": "La cartouche Waterdrop G2MRO est-elle compatible avec le G3P600 ?",
+        "answer": "Non. La référence G2MRO est conçue exclusivement pour le système Waterdrop G2 400 GPD ; les modèles G3P600 et G3P800 emploient d'autres cartouches RO dédiées."
+      },
+      {
+        "question": "Faut-il couper l'eau avant de remplacer une cartouche G2MRO ?",
+        "answer": "Oui, il est recommandé de fermer la vanne d'arrivée d'eau froide et d'ouvrir brièvement le robinet osmosé pour relâcher la pression avant de déverrouiller l'ancienne cartouche."
+      },
+      {
+        "question": "Faut-il réinitialiser le voyant du système après la pose de la G2MRO ?",
+        "answer": "Oui, après insertion de la nouvelle cartouche et rinçage complet recommandé par le manuel, pensez à maintenir le bouton de réinitialisation dédié sur l'appareil pour repartir sur un cycle propre."
+      }
+    ]
+  },
+  {
+    "slug": "brita-on-tap-v",
+    "name": "BRITA système de filtration sur robinet ON TAP, 1 filtre inclus",
+    "shortName": "BRITA ON TAP V",
+    "brand": "BRITA",
+    "categorySlug": "filtres-robinet",
+    "roleBadge": "Meilleur choix locataire",
+    "budgetRange": "Entre 25 € et 45 €",
+    "budgetTier": "petit",
+    "installationType": "sans-percage",
+    "amazonUrl": "https://link.amazon/B0ifWaSpN",
+    "image": "/images/filtre-robinet-blanc.webp",
+    "imageAlt": "Système de filtration sur robinet BRITA ON TAP V monté sur un mitigeur de cuisine",
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "seoTitle": "BRITA ON TAP V : avis technique filtre sur robinet sans perçage",
+    "seoDescription": "Analyse du filtre sur robinet BRITA ON TAP V : 5 adaptateurs inclus, sélecteur eau filtrée/douchette, indicateur calendrier et réduction de certains PFAS.",
+    "shortSummary": "Un système sur robinet simple à visser sans outil avec 5 adaptateurs inclus, sélecteur de jet pratique et cartouches faciles à trouver en France.",
+    "keyStrengths": [
+      "5 adaptateurs inclus et bascule instantanée entre eau filtrée et douchette",
+      "Cartouches ON TAP V très faciles à trouver et réduction annoncée de certains PFAS"
+    ],
+    "cardSpecs": [
+      "Montage : sans outil (5 adaptateurs)",
+      "Suivi : molette calendrier intégrée"
+    ],
+    "keyMetrics": [
+      {
+        "label": "Adaptateurs inclus",
+        "value": "5 embouts",
+        "detail": "Pour robinets standards"
+      },
+      {
+        "label": "Modes de jet",
+        "value": "Filtré / Douchette",
+        "detail": "Bascule sans démontage"
+      },
+      {
+        "label": "Rappel entretien",
+        "value": "Calendrier",
+        "detail": "Molette mécanique manuelle"
+      },
+      {
+        "label": "Cartouche fournie",
+        "value": "1× ON TAP V",
+        "detail": "Réduit chlore et certains PFAS"
+      }
+    ],
+    "pros": [
+      "Installation réversible en quelques minutes, parfaitement adaptée aux locataires",
+      "5 adaptateurs fournis couvrant la majorité des robinets classiques à mousseur rond",
+      "Sélecteur pratique pour passer en douchette non filtrée lors de la vaisselle",
+      "Disponibilité très large des recharges BRITA en ligne comme en magasin"
+    ],
+    "cons": [
+      "Incompatible avec les robinets à douchette extractible ou bec non fileté",
+      "Indicateur calendrier manuel (pas de compteur digital de litres sur la version V)",
+      "Ne remplace pas un adoucisseur sur une eau extrêmement calcaire"
+    ],
+    "chooseIf": [
+      "Vous êtes locataire et voulez une eau filtrée au robinet immédiatement, sans encombrer le réfrigérateur",
+      "Vous privilégiez une marque dont les cartouches de rechange restent simples à sourcer sur la durée"
+    ],
+    "avoidIf": [
+      "Votre cuisine est équipée d'un mitigeur à douchette extractible",
+      "Vous recherchez une filtration par osmose inverse éliminant presque tous les minéraux dissous"
+    ],
+    "technicalAnalysis": [
+      "Le BRITA ON TAP V vise l'efficacité pratique pour les foyers qui ne veulent ni carafe à remplir en permanence ni travaux sous l'évier. Grâce aux 5 adaptateurs fournis, il remplace le mousseur d'un robinet standard en quelques minutes et permet de basculer à la demande entre eau filtrée et jet douchette non filtré.",
+      "La cartouche ON TAP V incluse cible l'amélioration du goût (chlore) ainsi que la réduction de certains PFAS documentés par la marque. Son indicateur calendrier manuel reste sobre, mais il impose un minimum de rigueur pour penser à changer la cartouche à échéance."
+    ],
+    "specsTable": [
+      { "label": "Modèle", "value": "BRITA ON TAP V (1 filtre inclus)" },
+      { "label": "Installation", "value": "Directement sur robinet standard, sans outil" },
+      { "label": "Adaptateurs fournis", "value": "5 adaptateurs" },
+      { "label": "Sélecteur", "value": "Eau filtrée / eau non filtrée (douchette)" },
+      { "label": "Indicateur de changement", "value": "Calendrier mécanique intégré" },
+      { "label": "Substances ciblées", "value": "Chlore, goût, certains PFAS documentés par BRITA" },
+      { "label": "Budget indicatif", "value": "Entre 25 € et 45 €" }
+    ],
+    "idealProfile": "Locataire ou foyer de 1 à 3 personnes équipé d'un robinet classique cherchant une solution simple, abordable et facile à recharger.",
+    "authorSynthesis": "Un classique rassurant pour débuter la filtration au robinet sans perçage. Avant de commander, vérifiez simplement que le mousseur de votre robinet se dévisse.",
+    "relatedGuideSlug": "filtre-eau-robinet-anti-pfas-pesticides",
+    "relatedGuideTitle": "Filtre à eau sur robinet anti-PFAS et pesticides : comparatif",
+    "faqs": [
+      {
+        "question": "Quelle différence entre le BRITA ON TAP V et la version Pro V-MF ?",
+        "answer": "La version ON TAP V présentée ici utilise une molette calendrier mécanique simple, tandis que les versions Pro ajoutent un écran digital de décompte des litres et une membrane de microfiltration complémentaire."
+      },
+      {
+        "question": "Comment éviter les micro-fuites à la jonction du BRITA ON TAP V ?",
+        "answer": "Assurez-vous que le joint en caoutchouc d'origine est bien retiré du robinet avant de poser l'adaptateur choisi, puis serrez fermement à la main sans forcer avec une pince."
+      },
+      {
+        "question": "Peut-on utiliser la position eau filtrée pour rincer les légumes ?",
+        "answer": "Oui, tant que l'eau reste froide ; en revanche, rebasculez systématiquement en mode non filtré pour la vaisselle à l'eau chaude."
+      }
+    ]
+  },
+  {
+    "slug": "waterdrop-fc-01",
+    "name": "Waterdrop FC-01 Robinet Filtrant avec Matériau Hautement Adsorbant",
+    "shortName": "Waterdrop FC-01",
+    "brand": "Waterdrop",
+    "categorySlug": "filtres-robinet",
+    "roleBadge": "Meilleur rapport capacité/prix",
+    "budgetRange": "Moins de 35 €",
+    "budgetTier": "petit",
+    "installationType": "sans-percage",
+    "amazonUrl": "https://link.amazon/B05CP40rs",
+    "image": "/images/filtre-robinet-argent.webp",
+    "imageAlt": "Filtre sur robinet finition argent Waterdrop FC-01 installé sur un évier en inox",
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "seoTitle": "Waterdrop FC-01 : avis technique filtre robinet NSF 372 (1200 L)",
+    "seoDescription": "Fiche technique du Waterdrop FC-01 : capacité jusqu'à 1 200 L, certifications NSF 42 et 372, réduction chlore, plomb et fluorure pour robinets standards.",
+    "shortSummary": "Un filtre sur robinet compact finition argent certifié NSF 372, remarquable par sa capacité de 1 200 litres qui réduit le coût au litre.",
+    "keyStrengths": [
+      "Capacité élevée jusqu'à 1 200 litres avec la cartouche incluse",
+      "Certifications NSF 42 et 372 (chlore, plomb, fluorure et matériaux sans plomb)"
+    ],
+    "cardSpecs": [
+      "Capacité : jusqu'à 1 200 L",
+      "Certifications : NSF 42 & 372"
+    ],
+    "keyMetrics": [
+      {
+        "label": "Capacité cartouche",
+        "value": "1 200 L",
+        "detail": "Autonomie étendue"
+      },
+      {
+        "label": "Certifications",
+        "value": "NSF 42 & 372",
+        "detail": "Goût/chlore et sans plomb"
+      },
+      {
+        "label": "Cibles annoncées",
+        "value": "Chlore, plomb",
+        "detail": "Ainsi que fluorure"
+      },
+      {
+        "label": "Finition",
+        "value": "Argent / Blanc",
+        "detail": "Levier latéral compact"
+      }
+    ],
+    "pros": [
+      "Autonomie de 1 200 L supérieure à la plupart des filtres sur robinet de ce budget",
+      "Certifications NSF 42 et 372 clairement affichées sur la fiche produit",
+      "Finition argent sobre qui s'intègre bien sur un mitigeur chromé",
+      "Budget d'entrée très contenu avec un filtre inclus"
+    ],
+    "cons": [
+      "Réservé aux robinets standards (inadapté aux douchettes extractibles et becs spéciaux)",
+      "Pas d'afficheur électronique de litres restants",
+      "Réduit les substances ciblées mais n'adoucit pas une eau très calcaire"
+    ],
+    "chooseIf": [
+      "Vous voulez le coût d'entretien au litre le plus bas possible sur un filtre de robinet compact",
+      "Vous accordez de l'importance aux certifications NSF 42 et 372 sur un petit budget"
+    ],
+    "avoidIf": [
+      "Votre robinet possède une douchette extractible ou un embout non standard",
+      "Vous souhaitez une élimination quasi complète du tartre"
+    ],
+    "technicalAnalysis": [
+      "Le Waterdrop FC-01 se distingue sur le segment des filtres de robinet abordables par deux arguments factuels : une capacité annoncée de 1 200 litres par cartouche et une conformité aux normes NSF 42 et 372. Là où certaines carafes imposent un changement mensuel, ce format espace sensiblement les rachats de consommables.",
+      "Son levier latéral permet d'alterner instantanément entre eau du réseau et eau filtrée froide. La cible annoncée couvre le chlore, le plomb et le fluorure, ce qui en fait un candidat très solide pour un appartement ou une petite cuisine."
+    ],
+    "specsTable": [
+      { "label": "Modèle", "value": "Waterdrop FC-01 (finition Argent, 1 filtre inclus)" },
+      { "label": "Capacité de filtration", "value": "Jusqu'à 1 200 L" },
+      { "label": "Certifications", "value": "NSF/ANSI 42 et 372" },
+      { "label": "Substances ciblées", "value": "Chlore, plomb, fluorure et impuretés altérant le goût" },
+      { "label": "Compatibilité", "value": "Robinets standards (hors douchettes extractibles)" },
+      { "label": "Budget indicatif", "value": "Moins de 35 €" }
+    ],
+    "idealProfile": "Étudiant, couple ou locataire cherchant un filtre sur robinet certifié NSF avec une grande autonomie en litres et un petit budget.",
+    "authorSynthesis": "Difficile de faire plus rationnel sous 35 € : 1 200 litres d'autonomie et des certifications NSF 42/372 vérifiables, à condition d'avoir un robinet standard.",
+    "relatedGuideSlug": "meilleur-filtre-eau-moins-de-100-euros",
+    "relatedGuideTitle": "Meilleur filtre à eau à moins de 100 € : comparatif technique",
+    "faqs": [
+      {
+        "question": "Combien de mois dure une cartouche de 1 200 L sur le Waterdrop FC-01 ?",
+        "answer": "Pour un foyer consommant environ 10 litres d'eau filtrée par jour (boisson et cuisson), une capacité de 1 200 L représente environ 3 à 4 mois d'utilisation avant remplacement."
+      },
+      {
+        "question": "Le Waterdrop FC-01 réduit-il le débit du robinet ?",
+        "answer": "En mode non filtré le débit reste identique au robinet d'origine ; en mode filtré, le passage dans le média adsorbant ralentit légèrement le flux tout en restant adapté au remplissage d'une carafe."
+      },
+      {
+        "question": "Peut-on monter le Waterdrop FC-01 sur un robinet d'évier ancien ?",
+        "answer": "Oui si le bec possède un filetage rond standard dévissable ; en cas de bec lisse sans filetage, ce type de filtre ne pourra pas être vissé."
+      }
+    ]
+  },
+  {
+    "slug": "philips-awp3703-ontap",
+    "name": "Philips Water Filtre à Eau sur Robinet AWP3703/10 Ontap",
+    "shortName": "Philips AWP3703/10 Ontap",
+    "brand": "Philips Water",
+    "categorySlug": "filtres-robinet",
+    "roleBadge": "Meilleur compact simple",
+    "budgetRange": "Moins de 30 €",
+    "budgetTier": "petit",
+    "installationType": "sans-percage",
+    "amazonUrl": "https://link.amazon/B0hlxf2E7",
+    "image": "/images/filtre-robinet-compact.webp",
+    "imageAlt": "Filtre sur robinet blanc compact Philips AWP3703/10 monté sur un robinet moderne",
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "seoTitle": "Philips AWP3703/10 Ontap : avis technique filtre robinet 1000 L",
+    "seoDescription": "Fiche technique du Philips Water AWP3703/10 Ontap : microfiltration sur robinet, capacité 1 000 L, réduction du chlore et des sédiments sans perçage.",
+    "shortSummary": "Un filtre de microfiltration compact de Philips Water conçu pour réduire le chlore et les sédiments sur 1 000 litres, avec un encombrement minimal.",
+    "keyStrengths": [
+      "Microfiltration dédiée au chlore et aux sédiments sur 1 000 L",
+      "Format discret blanc facile à poser et à entretenir au quotidien"
+    ],
+    "cardSpecs": [
+      "Capacité : 1 000 L par cartouche",
+      "Technologie : Microfiltration"
+    ],
+    "keyMetrics": [
+      {
+        "label": "Capacité cartouche",
+        "value": "1 000 L",
+        "detail": "1 cartouche incluse"
+      },
+      {
+        "label": "Technologie",
+        "value": "Microfiltration",
+        "detail": "Chlore et sédiments"
+      },
+      {
+        "label": "Installation",
+        "value": "Sur robinet",
+        "detail": "Sans perçage ni outil"
+      },
+      {
+        "label": "Encombrement",
+        "value": "Compact",
+        "detail": "Boîtier blanc léger"
+      }
+    ],
+    "pros": [
+      "Format léger qui tire peu sur le bec du robinet",
+      "Capacité de 1 000 L confortable pour plusieurs mois de boisson quotidienne",
+      "Microfiltration efficace sur le goût de chlore et les particules en suspension",
+      "Budget très accessible pour tester la filtration au robinet"
+    ],
+    "cons": [
+      "Capacité légèrement inférieure au Waterdrop FC-01 (1 000 L vs 1 200 L)",
+      "Même contrainte d'incompatibilité avec les douchettes extractibles",
+      "Moins documenté sur les certifications NSF avancées que les systèmes sous-évier"
+    ],
+    "chooseIf": [
+      "Vous cherchez un filtre sur robinet très discret et simple pour retirer le goût de chlore et les sédiments",
+      "Vous équipez une petite cuisine de location avec un budget sous 30 €"
+    ],
+    "avoidIf": [
+      "Vous ciblez en priorité les métaux dissous ou les minéraux du calcaire (orientez-vous vers l'osmose)",
+      "Votre robinet n'accepte pas les adaptateurs de mousseur standards"
+    ],
+    "technicalAnalysis": [
+      "Le Philips Water AWP3703/10 Ontap joue la carte de la simplicité : un boîtier blanc compact, une cartouche de microfiltration donnée pour 1 000 litres et une pose directe sur le bec du robinet. Il s'adresse aux foyers gênés avant tout par le goût prononcé de chlore ou les fines particules issues d'anciennes canalisations.",
+      "Par rapport aux modèles plus volumineux, sa légèreté limite la contrainte mécanique sur les mitigeurs d'entrée de gamme fréquents en location. Comme tout filtre de robinet, son efficacité dépend du respect strict d'un usage à l'eau froide."
+    ],
+    "specsTable": [
+      { "label": "Modèle", "value": "Philips Water AWP3703/10 Ontap" },
+      { "label": "Technologie", "value": "Microfiltration sur robinet" },
+      { "label": "Capacité annoncée", "value": "1 000 L (1 cartouche incluse)" },
+      { "label": "Cibles principales", "value": "Chlore, sédiments et substances altérant le goût" },
+      { "label": "Installation", "value": "Sans perçage sur robinet standard" },
+      { "label": "Budget indicatif", "value": "Moins de 30 €" }
+    ],
+    "idealProfile": "Foyer en appartement cherchant un filtre de robinet léger et abordable pour supprimer le goût de chlore et les sédiments.",
+    "authorSynthesis": "Une option propre et légère sous 30 € pour améliorer le goût de l'eau au robinet. Si vous voulez pousser un cran plus loin sur la capacité et les normes NSF, comparez-le directement au Waterdrop FC-01.",
+    "relatedGuideSlug": "meilleur-filtre-eau-locataire-sans-percage",
+    "relatedGuideTitle": "Meilleur filtre à eau pour locataire sans perçage",
+    "faqs": [
+      {
+        "question": "Quelles cartouches de remplacement utilise le Philips AWP3703/10 ?",
+        "answer": "Il fonctionne avec les cartouches de rechange Philips Water série On Tap compatibles AWP3703, disponibles en packs de plusieurs unités."
+      },
+      {
+        "question": "Le Philips AWP3703/10 convient-il pour filtrer l'eau destinée à la cafetière ?",
+        "answer": "Il améliore nettement le goût du café en réduisant le chlore, mais comme il ne déminéralise pas l'eau, un détartrage périodique de la machine reste nécessaire en région calcaire."
+      },
+      {
+        "question": "Que faire si le débit ralentit avant d'atteindre 1 000 litres ?",
+        "answer": "Dans les immeubles aux canalisations anciennes chargées en sédiments, la cartouche peut colmater plus vite ; un remplacement anticipé rétablit le débit normal."
+      }
+    ]
+  },
+  {
+    "slug": "british-berkefeld-8-5l",
+    "name": "British Berkefeld Système de filtration par gravité Ultra Sterasyl 8.5 L",
+    "shortName": "British Berkefeld 8,5 L",
+    "brand": "British Berkefeld (Doulton)",
+    "categorySlug": "filtres-gravite",
+    "roleBadge": "Meilleure alternative Berkey",
+    "budgetRange": "Entre 260 € et 330 €",
+    "budgetTier": "eleve",
+    "installationType": "sans-percage",
+    "amazonUrl": "https://link.amazon/B0d5Yt7vK",
+    "image": "/images/filtre-gravite-grand.webp",
+    "imageAlt": "Fontaine de filtration par gravité en inox 8,5 litres British Berkefeld sur comptoir",
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "seoTitle": "British Berkefeld 8,5 L Ultra Sterasyl : avis filtre gravité",
+    "seoDescription": "Analyse du British Berkefeld 8,5 L (Doulton) : cuve inox, 2 cartouches Ultra Sterasyl, fonctionne sans électricité ni plomberie et conserve les minéraux.",
+    "shortSummary": "La référence britannique historique en acier inoxydable (8,5 L) livrée avec 2 cartouches Ultra Sterasyl, conçue pour fonctionner sans plomberie ni électricité.",
+    "keyStrengths": [
+      "Grande capacité 8,5 L en acier inoxydable avec 2 cartouches Ultra Sterasyl incluses",
+      "Zéro électricité, zéro plomberie et préservation des minéraux naturels"
+    ],
+    "cardSpecs": [
+      "Capacité : 8,5 litres (inox)",
+      "Filtres : 2× Ultra Sterasyl inclus"
+    ],
+    "keyMetrics": [
+      {
+        "label": "Capacité utile",
+        "value": "8,5 L",
+        "detail": "Adaptée à une famille"
+      },
+      {
+        "label": "Cartouches incluses",
+        "value": "2× Ultra Sterasyl",
+        "detail": "Bougies Doulton"
+      },
+      {
+        "label": "Matériau cuve",
+        "value": "Acier inox",
+        "detail": "Durable sans plastique"
+      },
+      {
+        "label": "Branchement",
+        "value": "Aucun",
+        "detail": "100 % gravité autonome"
+      }
+    ],
+    "pros": [
+      "Fabricant historique reconnu (Doulton / British Berkefeld) avec cartouches Ultra Sterasyl réputées",
+      "Capacité généreuse de 8,5 L évitant les remplissages multiples pour une famille",
+      "Fonctionnement totalement autonome sans prise secteur ni raccordement sous évier",
+      "Conserve les minéraux dissous tout en donnant une eau au goût neutre"
+    ],
+    "cons": [
+      "Encombrement conséquent en hauteur sur le plan de travail",
+      "Budget initial plus élevé que le Phoenix Gravity 6 L",
+      "Filtration lente par gravité nécessitant d'anticiper le remplissage"
+    ],
+    "chooseIf": [
+      "Vous cherchez une alternative sérieuse et pérenne à Berkey pour une famille de 3 à 5 personnes",
+      "Vous voulez une cuve tout inox durable utilisable en appartement comme en maison secondaire"
+    ],
+    "avoidIf": [
+      "Votre plan de travail est très étroit ou bloqué par des meubles hauts bas",
+      "Vous préférez de l'eau filtrée instantanément au débit du robinet"
+    ],
+    "technicalAnalysis": [
+      "Conçu par Doulton, le British Berkefeld 8,5 L constitue l'alternative la plus établie aux fontaines Berkey. Son principe repose sur deux cuves empilées en acier inoxydable et deux bougies Ultra Sterasyl qui filtrent l'eau par simple gravité, sans électricité, sans rejet d'eau et sans modification de plomberie.",
+      "Avec 8,5 litres de capacité, il couvre aisément la consommation quotidienne d'un foyer familial tout en préservant les minéraux naturellement présents dans l'eau. Le seul vrai prérequis est logistique : prévoir un emplacement stable sur le plan de travail avec assez de hauteur libre pour soulever le couvercle."
+    ],
+    "specsTable": [
+      { "label": "Modèle", "value": "British Berkefeld Ultra Sterasyl 8,5 L (Doulton)" },
+      { "label": "Capacité", "value": "8,5 litres" },
+      { "label": "Cartouches fournies", "value": "2 cartouches Ultra Sterasyl" },
+      { "label": "Matériau du corps", "value": "Acier inoxydable" },
+      { "label": "Électricité / Plomberie", "value": "Aucune requise" },
+      { "label": "Minéraux", "value": "Conservés" },
+      { "label": "Budget indicatif", "value": "Entre 260 € et 330 €" }
+    ],
+    "idealProfile": "Famille de 3 à 5 personnes (locataire ou propriétaire) voulant une fontaine inox durable, autonome et sans travaux.",
+    "authorSynthesis": "Si vous avez la place sur le comptoir et souhaitez un système par gravité éprouvé sur le long terme, le British Berkefeld 8,5 L reste la valeur sûre du rayon.",
+    "relatedGuideSlug": "filtre-eau-gravite-alternatives-berkey",
+    "relatedGuideTitle": "Alternatives au filtre à gravité Berkey : comparatif complet",
+    "faqs": [
+      {
+        "question": "Peut-on nettoyer les bougies Ultra Sterasyl du British Berkefeld ?",
+        "answer": "Oui, l'enveloppe céramique externe peut être brossée délicatement sous l'eau claire (sans savon) lorsque le débit diminue à cause des sédiments, ce qui prolonge le confort d'usage entre deux remplacements."
+      },
+      {
+        "question": "Quelle différence entre le British Berkefeld 8,5 L et le format 6 L ?",
+        "answer": "La technologie de filtration est identique ; le format 8,5 L offre une réserve plus confortable pour une famille ou un usage cuisine + boisson, au prix d'un diamètre légèrement supérieur."
+      },
+      {
+        "question": "Faut-il surélever le British Berkefeld pour glisser une carafe sous le robinet ?",
+        "answer": "Sur un plan de travail plat, poser la fontaine au bord du comptoir ou sur un petit socle dédié facilite nettement le remplissage des verres hauts et des gourdes."
+      }
+    ]
+  },
+  {
+    "slug": "phoenix-gravity-6l",
+    "name": "Phoenix Gravity - 6 litres certifié NSF/ANSI 42 et 372 système de filtration d'eau sur comptoir en acier inoxydable avec 2 cartouches Smart Carbon",
+    "shortName": "Phoenix Gravity 6 L",
+    "brand": "Phoenix Gravity",
+    "categorySlug": "filtres-gravite",
+    "roleBadge": "Meilleur rapport qualité-prix gravité",
+    "budgetRange": "Entre 170 € et 210 €",
+    "budgetTier": "moyen",
+    "installationType": "sans-percage",
+    "amazonUrl": "https://link.amazon/B0hmJLJnK",
+    "image": "/images/filtre-gravite-compact.webp",
+    "imageAlt": "Système de filtration par gravité 6 litres Phoenix Gravity en acier inoxydable avec robinet inox",
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "seoTitle": "Phoenix Gravity 6 L : avis filtre gravité inox NSF 42 & 372",
+    "seoDescription": "Fiche technique du Phoenix Gravity 6 litres : cuve inox, robinet acier inox inclus, 2 cartouches Smart Carbon et certifications NSF/ANSI 42 et 372.",
+    "shortSummary": "Une fontaine par gravité 6 L en acier inoxydable livrée avec un robinet inox et 2 cartouches Smart Carbon certifiées NSF/ANSI 42 et 372, à budget plus doux.",
+    "keyStrengths": [
+      "Certifié NSF/ANSI 42 et 372 avec 2 cartouches Smart Carbon et robinet en acier inoxydable inclus",
+      "Format 6 L plus compact et plus accessible que les grandes cuves 8,5 L"
+    ],
+    "cardSpecs": [
+      "Capacité : 6 litres (inox)",
+      "Certifications : NSF/ANSI 42 & 372"
+    ],
+    "keyMetrics": [
+      {
+        "label": "Capacité utile",
+        "value": "6 L",
+        "detail": "Format compact 1 à 3 pers."
+      },
+      {
+        "label": "Certifications",
+        "value": "NSF 42 & 372",
+        "detail": "Goût/chlore et sans plomb"
+      },
+      {
+        "label": "Cartouches",
+        "value": "2× Smart Carbon",
+        "detail": "Charbon bloc incluses"
+      },
+      {
+        "label": "Robinet inclus",
+        "value": "Acier inox",
+        "detail": "Robinet métal fourni"
+      }
+    ],
+    "pros": [
+      "Robinet en acier inoxydable inclus d'origine (pas de robinet plastique à remplacer)",
+      "Certifications NSF/ANSI 42 et 372 explicitement documentées",
+      "Format 6 litres plus facile à loger dans une cuisine d'appartement",
+      "Budget sensiblement inférieur au British Berkefeld 8,5 L"
+    ],
+    "cons": [
+      "Capacité 6 L un peu juste pour une famille de 4 à 5 personnes qui cuisine à l'eau filtrée",
+      "Demande l'amorçage soigneux des 2 cartouches Smart Carbon avant la première utilisation",
+      "Comme tout système par gravité, occupe une zone fixe du plan de travail"
+    ],
+    "chooseIf": [
+      "Vous êtes 1 à 3 personnes et cherchez une fontaine inox certifiée NSF 42/372 sans dépasser les 210 €",
+      "Vous appréciez d'avoir directement un robinet en acier inoxydable dans le coffret"
+    ],
+    "avoidIf": [
+      "Vous êtes une grande famille consommant plus de 8 litres d'eau filtrée par jour",
+      "Vous voulez des bougies céramiques nettoyables en surface (préférez alors le British Berkefeld)"
+    ],
+    "technicalAnalysis": [
+      "Le Phoenix Gravity 6 L répond directement au principal frein des fontaines à gravité haut de gamme : l'encombrement et le ticket d'entrée. Son format de 6 litres trouve plus facilement sa place dans une cuisine urbaine tout en conservant une construction en acier inoxydable et un robinet métal inclus dès la boîte.",
+      "Les deux cartouches Smart Carbon fournies s'appuient sur les certifications NSF/ANSI 42 et 372. Avant la mise en service, l'étape d'amorçage des cartouches au robinet reste essentielle pour chasser l'air des pores du charbon et obtenir un débit régulier."
+    ],
+    "specsTable": [
+      { "label": "Modèle", "value": "Phoenix Gravity 6 litres" },
+      { "label": "Capacité", "value": "6 litres" },
+      { "label": "Certifications", "value": "NSF/ANSI 42 et 372" },
+      { "label": "Cartouches incluses", "value": "2 cartouches Smart Carbon (noir)" },
+      { "label": "Matériaux", "value": "Cuves et robinet en acier inoxydable" },
+      { "label": "Installation", "value": "Sur comptoir, sans électricité ni plomberie" },
+      { "label": "Budget indicatif", "value": "Entre 170 € et 210 €" }
+    ],
+    "idealProfile": "Solo ou couple en appartement cherchant une alternative inox à Berkey, plus compacte et mieux équipée d'origine grâce au robinet métal.",
+    "authorSynthesis": "Un très bon compromis technique entre budget, compacité et finitions inox. Pour 1 à 3 personnes, le format 6 L avec robinet métal inclus coche les bonnes cases.",
+    "relatedGuideSlug": "filtre-eau-gravite-alternatives-berkey",
+    "relatedGuideTitle": "Alternatives au filtre à gravité Berkey : comparatif complet",
+    "faqs": [
+      {
+        "question": "Pourquoi faut-il amorcer les cartouches Smart Carbon du Phoenix Gravity ?",
+        "answer": "L'amorçage consiste à forcer l'eau à travers le média neuf avant montage afin d'évacuer les bulles d'air et la poussière de charbon ; sans cette étape, la filtration par gravité reste très lente."
+      },
+      {
+        "question": "Le robinet inox du Phoenix Gravity nécessite-t-il une clé pour le montage ?",
+        "answer": "Un serrage ferme à la main suffit généralement en veillant à placer correctement les deux joints silicone de part et d'autre de la paroi inox."
+      },
+      {
+        "question": "Peut-on utiliser le Phoenix Gravity avec une seule cartouche ?",
+        "answer": "Oui si vous disposez d'un bouchon d'obturation pour le second orifice, mais l'usage des deux cartouches fournies double le débit de filtration au quotidien."
+      }
+    ]
+  },
+  {
+    "slug": "brita-carafe-verre-2-5l",
+    "name": "Carafe Filtrante en Verre BRITA MAXTRA, 3 cartouches Pure Performance",
+    "shortName": "BRITA Carafe en Verre 2,5 L",
+    "brand": "BRITA",
+    "categorySlug": "carafes-filtrantes",
+    "roleBadge": "Meilleur choix matériaux sains",
+    "budgetRange": "Entre 55 € et 75 €",
+    "budgetTier": "moyen",
+    "installationType": "sans-percage",
+    "amazonUrl": "https://link.amazon/B0cM8fiCq",
+    "image": "/images/carafe-verre.webp",
+    "imageAlt": "Carafe filtrante en verre transparent BRITA 2,5 L avec couvercle bleu clair sur table",
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "seoTitle": "Carafe en verre BRITA MAXTRA 2,5 L : avis technique 3 filtres",
+    "seoDescription": "Analyse de la carafe filtrante en verre BRITA 2,5 L : 3 cartouches MAXTRA PRO Pure Performance incluses, Smart Light LED et réduction chlore/métaux/certains PFAS.",
+    "shortSummary": "Une carafe en verre borosilicate de 2,5 L livrée avec 3 cartouches MAXTRA PRO Pure Performance et un voyant Smart Light pour éviter le contact prolongé avec le plastique.",
+    "keyStrengths": [
+      "Corps en verre de 2,5 L qui ne retient ni odeurs ni rayures",
+      "Coffret livré avec 3 cartouches MAXTRA PRO Pure Performance et voyant Smart Light"
+    ],
+    "cardSpecs": [
+      "Capacité : 2,5 L (verre)",
+      "Pack : 3 cartouches incluses"
+    ],
+    "keyMetrics": [
+      {
+        "label": "Matériau principal",
+        "value": "Verre",
+        "detail": "Sans transfert d'odeur"
+      },
+      {
+        "label": "Capacité totale",
+        "value": "2,5 L",
+        "detail": "Format table & frigo"
+      },
+      {
+        "label": "Cartouches incluses",
+        "value": "3× MAXTRA PRO",
+        "detail": "Pure Performance"
+      },
+      {
+        "label": "Indicateur",
+        "value": "Smart Light LED",
+        "detail": "Rappel visuel changement"
+      }
+    ],
+    "pros": [
+      "Corps en verre beaucoup plus propre visuellement dans la durée que le plastique",
+      "3 cartouches MAXTRA PRO Pure Performance fournies pour démarrer plusieurs mois",
+      "Réduction annoncée du chlore, des métaux et de certains PFAS",
+      "Voyant lumineux BRITA Smart Light et couvercle rabattable pratique"
+    ],
+    "cons": [
+      "Plus lourde et fragile à manipuler qu'une carafe légère sans BPA",
+      "L'entonnoir interne reste en matériau synthétique biosourcé, pas en verre",
+      "Coût d'achat initial nettement supérieur à une carafe classique"
+    ],
+    "chooseIf": [
+      "Vous voulez limiter le contact prolongé de l'eau filtrée avec du plastique et poser une belle carafe sur la table",
+      "Vous cherchez des cartouches faciles à trouver partout en France (écosystème MAXTRA PRO)"
+    ],
+    "avoidIf": [
+      "Vous préférez une très grande contenance légère (3,5 L) à prix plancher",
+      "Vous consommez plus de 4 litres par jour (un filtre sur robinet reviendra vite moins cher)"
+    ],
+    "technicalAnalysis": [
+      "La carafe en verre BRITA répond à une demande croissante : conserver la simplicité d'une carafe filtrante tout en remplaçant la cuve plastique par du verre. Le coffret avec 3 cartouches MAXTRA PRO Pure Performance permet de couvrir d'emblée les premiers mois d'utilisation sans rachat immédiat.",
+      "Les cartouches Pure Performance ciblent le goût de chlore, certaines impuretés, des métaux (plomb, cuivre) et certains PFAS selon les données BRITA. L'indicateur LED Smart Light sur le couvercle rappelle le moment du changement, tandis que la cuve en verre se nettoie très facilement sans ternir."
+    ],
+    "specsTable": [
+      { "label": "Modèle", "value": "BRITA Carafe Filtrante en Verre MAXTRA (Bleu Clair)" },
+      { "label": "Capacité totale", "value": "2,5 L" },
+      { "label": "Matériau du pichet", "value": "Verre" },
+      { "label": "Cartouches incluses", "value": "3 cartouches MAXTRA PRO Pure Performance" },
+      { "label": "Indicateur", "value": "BRITA Smart Light LTI (LED)" },
+      { "label": "Cibles annoncées", "value": "Chlore, métaux, impuretés, certains PFAS documentés" },
+      { "label": "Budget indicatif", "value": "Entre 55 € et 75 €" }
+    ],
+    "idealProfile": "Personne seule ou couple attaché aux matériaux durables (verre sur table) qui veut une solution zéro montage.",
+    "authorSynthesis": "La carafe en verre la plus aboutie pour une table de cuisine, à condition d'accepter son poids plein et le rythme de remplacement régulier des cartouches MAXTRA.",
+    "relatedGuideSlug": "meilleure-carafe-filtrante-verre-sans-bpa",
+    "relatedGuideTitle": "Meilleure carafe filtrante en verre et sans BPA : comparatif",
+    "faqs": [
+      {
+        "question": "Le voyant BRITA Smart Light peut-il passer au lave-vaisselle ?",
+        "answer": "Non, le module LED Smart Light doit être retiré du couvercle avant tout lavage au lave-vaisselle pour éviter d'endommager l'électronique."
+      },
+      {
+        "question": "Les cartouches MAXTRA PRO Expert Anti-Tartre sont-elles compatibles avec cette carafe en verre ?",
+        "answer": "Oui, l'entonnoir accepte indifféremment les cartouches MAXTRA PRO Pure Performance et Expert Anti-Tartre selon que votre priorité soit le goût/contaminants ou la réduction du tartre."
+      },
+      {
+        "question": "La carafe en verre BRITA 2,5 L rentre-t-elle dans une porte de réfrigérateur ?",
+        "answer": "Son diamètre est prévu pour la plupart des balconnets standards, mais mieux vaut mesurer la largeur de votre porte si vous avez un réfrigérateur compact."
+      }
+    ]
+  },
+  {
+    "slug": "waterdrop-chubby-3-5l",
+    "name": "Waterdrop PT-04W Chubby Carafe Filtrante, 3,5L, Certifiée NSF, Poignée Bois",
+    "shortName": "Waterdrop Chubby 3,5 L",
+    "brand": "Waterdrop",
+    "categorySlug": "carafes-filtrantes",
+    "roleBadge": "Meilleur petit budget carafe",
+    "budgetRange": "Moins de 30 €",
+    "budgetTier": "petit",
+    "installationType": "sans-percage",
+    "amazonUrl": "https://link.amazon/B0fIoei8b",
+    "image": "/images/carafe-bois.webp",
+    "imageAlt": "Carafe filtrante transparente 3,5 L Waterdrop Chubby avec poignée en bois clair",
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "seoTitle": "Waterdrop Chubby PT-04W 3,5 L : avis carafe filtrante NSF",
+    "seoDescription": "Fiche technique de la Waterdrop PT-04W Chubby 3,5 L : sans BPA, certifiée NSF, filtre longue durée 3 mois (200 gallons) et poignée en bois solide.",
+    "shortSummary": "Une carafe sans BPA grande capacité (3,5 L) à poignée bois, certifiée NSF et dotée d'un filtre longue durée annoncé pour 3 mois ou 200 gallons.",
+    "keyStrengths": [
+      "Grande capacité de 3,5 L sans BPA à budget très contenu",
+      "Cartouche longue durée annoncée pour 3 mois (200 gallons) et certification NSF"
+    ],
+    "cardSpecs": [
+      "Capacité : 3,5 L (sans BPA)",
+      "Autonomie filtre : 3 mois / 200 gal"
+    ],
+    "keyMetrics": [
+      {
+        "label": "Capacité totale",
+        "value": "3,5 L",
+        "detail": "Moins de remplissages"
+      },
+      {
+        "label": "Autonomie filtre",
+        "value": "3 mois",
+        "detail": "Jusqu'à 200 gallons (~757 L)"
+      },
+      {
+        "label": "Certification",
+        "value": "NSF",
+        "detail": "Sans BPA"
+      },
+      {
+        "label": "Ergonomie",
+        "value": "Poignée bois",
+        "detail": "Bois solide naturel"
+      }
+    ],
+    "pros": [
+      "Autonomie du filtre de 3 mois (200 gallons) qui divise le nombre de remplacements annuels",
+      "Grande contenance de 3,5 L pratique pour 2 à 3 personnes",
+      "Budget très accessible pour une carafe certifiée NSF sans BPA",
+      "Poignée en bois solide offrant une bonne prise en main"
+    ],
+    "cons": [
+      "Corps en plastique sans BPA (moins inerte à long terme que le verre borosilicate)",
+      "Lavage à la main obligatoire à cause de la poignée en bois naturel",
+      "Format 3,5 L large qui ne rentre pas dans toutes les portes de réfrigérateur"
+    ],
+    "chooseIf": [
+      "Vous cherchez une carafe grand format à petit budget dont la cartouche dure 3 mois",
+      "Vous voulez éviter les changements mensuels tout en restant sur un système sans montage"
+    ],
+    "avoidIf": [
+      "Vous souhaitez absolument une carafe en verre lavable au lave-vaisselle",
+      "Votre réfrigérateur n'accepte que des pichets très étroits"
+    ],
+    "technicalAnalysis": [
+      "La Waterdrop PT-04W Chubby se démarque des carafes classiques par son ratio capacité/entretien : avec 3,5 litres de contenance totale et une cartouche annoncée pour 3 mois (200 gallons, soit environ 757 litres), elle réduit nettement la fréquence des remplissages comme des rachats de filtres.",
+      "Sa certification NSF et sa conception sans BPA répondent aux attentes essentielles sur le chlore et le fluorure. En contrepartie, sa poignée en bois solide impose un nettoyage manuel soigneux et son gabarit généreux se destine davantage à une étagère de frigo ou au plan de travail qu'à un balconnet étroit."
+    ],
+    "specsTable": [
+      { "label": "Modèle", "value": "Waterdrop PT-04W Chubby (Blanc, poignée bois)" },
+      { "label": "Capacité totale", "value": "3,5 L" },
+      { "label": "Matériaux", "value": "Sans BPA + poignée en bois solide" },
+      { "label": "Durée de la cartouche", "value": "Jusqu'à 3 mois / 200 gallons (~757 L)" },
+      { "label": "Certification", "value": "Certifiée NSF" },
+      { "label": "Substances ciblées", "value": "Chlore, fluorure et impuretés courantes" },
+      { "label": "Budget indicatif", "value": "Moins de 30 €" }
+    ],
+    "idealProfile": "Foyer ou étudiant à budget maîtrisé voulant une grande carafe sans BPA avec un filtre qui tient 3 mois.",
+    "authorSynthesis": "L'argument massue de cette Chubby, c'est son filtre 3 mois à petit prix. Si le plastique sans BPA et le lavage manuel ne vous gênent pas, son coût à l'usage est très compétitif.",
+    "relatedGuideSlug": "meilleure-carafe-filtrante-verre-sans-bpa",
+    "relatedGuideTitle": "Meilleure carafe filtrante en verre et sans BPA : comparatif",
+    "faqs": [
+      {
+        "question": "Comment entretenir la poignée en bois de la Waterdrop Chubby ?",
+        "answer": "Essuyez la poignée après chaque lavage à la main et ne la laissez jamais tremper dans l'évier ni passer au lave-vaisselle pour éviter que le bois ne gonfle ou ne se fissure."
+      },
+      {
+        "question": "Les cartouches BRITA MAXTRA sont-elles compatibles avec la Waterdrop Chubby ?",
+        "answer": "Non, la Waterdrop PT-04W utilise ses propres cartouches longue durée Waterdrop conçues pour 200 gallons."
+      },
+      {
+        "question": "Combien de temps prend la filtration d'un plein sur la Waterdrop Chubby ?",
+        "answer": "Le remplissage du réservoir supérieur s'écoule en quelques minutes grâce au débit calibré de la cartouche, ce qui reste pratique pour un usage quotidien."
+      }
+    ]
+  },
+  {
+    "slug": "aquabliss-sf220",
+    "name": "AquaBliss SF220 Filtre de douche universel haute performance multi-étages Chrome",
+    "shortName": "AquaBliss SF220 Chrome",
+    "brand": "AquaBliss",
+    "categorySlug": "filtres-douche",
+    "roleBadge": "Meilleur filtre douche multi-étages",
+    "budgetRange": "Entre 45 € et 65 €",
+    "budgetTier": "moyen",
+    "installationType": "douche",
+    "amazonUrl": "https://link.amazon/B0c5XuFUg",
+    "image": "/images/filtre-douche-multi.webp",
+    "imageAlt": "Filtre de douche universel chromé multi-étages AquaBliss SF220 dans une salle de bain claire",
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "seoTitle": "AquaBliss SF220 : avis technique filtre de douche multi-étages",
+    "seoDescription": "Fiche technique du filtre de douche AquaBliss SF220 Chrome : cartouche multi-étages remplaçable (6 mois), installation sans outil en 2 minutes.",
+    "shortSummary": "Un filtre de douche universel chromé à cartouche multi-étages remplaçable (durée indicative 6 mois), pensé pour se visser sans outil en 2 minutes.",
+    "keyStrengths": [
+      "Cartouche multi-étages remplaçable annoncée pour environ 6 mois d'usage",
+      "Montage universel sans outil en 2 minutes sur la majorité des douches"
+    ],
+    "cardSpecs": [
+      "Filtration : cartouche multi-étages",
+      "Pose : universelle sans outil (2 min)"
+    ],
+    "keyMetrics": [
+      {
+        "label": "Technologie",
+        "value": "Multi-étages",
+        "detail": "Cartouche interne remplaçable"
+      },
+      {
+        "label": "Durée cartouche",
+        "value": "~6 mois",
+        "detail": "Selon dureté et usage"
+      },
+      {
+        "label": "Installation",
+        "value": "2 minutes",
+        "detail": "Sans outil, raccord universel"
+      },
+      {
+        "label": "Finition",
+        "value": "Chrome",
+        "detail": "Format compact arrondi"
+      }
+    ],
+    "pros": [
+      "Installation rapide sans outil entre le mitigeur et le flexible (ou avant le pommeau)",
+      "Cartouche interne remplaçable évitant de jeter le boîtier chromé",
+      "Compatibilité universelle avec les douches fixes, à main ou pluie",
+      "Aide à améliorer le confort de douche face à une eau très chlorée"
+    ],
+    "cons": [
+      "Livré avec une seule cartouche installée (recharges à acheter séparément ensuite)",
+      "Ne remplace pas un adoucisseur d'eau général pour éliminer totalement le tartre",
+      "Boîtier arrondi un peu large à vérifier si la sortie du mitigeur est très proche du mur"
+    ],
+    "chooseIf": [
+      "Vous cherchez un filtre de douche multi-étages simple à poser sans outil dans un logement en location",
+      "Vous voulez une cartouche qui tient environ 6 mois sans perdre votre pommeau de douche actuel"
+    ],
+    "avoidIf": [
+      "Vous préférez un pack incluant d'emblée 3 cartouches pour plus d'un an de tranquillité (voir le Philips AWP1775)",
+      "Vous attendez une suppression complète du calcaire sur les parois vitrées"
+    ],
+    "technicalAnalysis": [
+      "L'AquaBliss SF220 s'insère directement sur le circuit de douche existant sans modifier votre pommeau ni votre colonne. Son boîtier chromé renferme une cartouche multi-étages remplaçable conçue pour travailler dans l'eau chaude et réduire le chlore ainsi que les sédiments qui rendent l'eau de douche agressive au ressenti.",
+      "Précision importante côté HydraClair : un filtre de douche améliore le confort cutané et capillaire lié au chlore, mais il ne constitue ni un dispositif médical ni un adoucisseur d'eau entier. Avant la première douche, laissez couler l'eau chaude 2 à 3 minutes pour rincer la cartouche neuve."
+    ],
+    "specsTable": [
+      { "label": "Modèle", "value": "AquaBliss SF220 (Chrome)" },
+      { "label": "Type de filtration", "value": "Cartouche multi-étages remplaçable" },
+      { "label": "Durée indicative cartouche", "value": "Environ 6 mois" },
+      { "label": "Installation", "value": "Universelle sans outil (~2 minutes)" },
+      { "label": "Compatibilité", "value": "Douches standards (mitigeur / flexible / pommeau)" },
+      { "label": "Budget indicatif", "value": "Entre 45 € et 65 €" }
+    ],
+    "idealProfile": "Locataire ou foyer exposé à une eau de ville fortement chlorée souhaitant conserver son pommeau actuel avec une pose en 2 minutes.",
+    "authorSynthesis": "Un filtre de douche universel simple et bien conçu. Pensez simplement à comparer son coût de recharge sur 18 mois avec le Philips AWP1775 livré directement avec 3 cartouches.",
+    "relatedGuideSlug": "meilleur-filtre-douche-anti-calcaire-peau-sensible",
+    "relatedGuideTitle": "Meilleur filtre de douche anti-calcaire et chlore : comparatif",
+    "faqs": [
+      {
+        "question": "Comment éviter les gouttes au pas de vis lors de la pose de l'AquaBliss SF220 ?",
+        "answer": "Enroulez 3 à 4 tours de ruban téflon sur le filetage du mitigeur avant de visser le filtre à la main, et vérifiez que le joint plat est bien positionné."
+      },
+      {
+        "question": "L'AquaBliss SF220 fait-il chuter la pression de la douche ?",
+        "answer": "Sur un réseau à pression normale, la perte reste minime une fois la cartouche rincée ; si le débit baisse après plusieurs mois, c'est généralement le signe que la cartouche est saturée en sédiments."
+      },
+      {
+        "question": "Peut-on installer l'AquaBliss SF220 sur un mitigeur thermostatique ?",
+        "answer": "Oui, il se visse simplement sur la sortie basse filetée 1/2 pouce du mitigeur thermostatique, juste avant le flexible."
+      }
+    ]
+  },
+  {
+    "slug": "philips-awp1775-douche",
+    "name": "Philips Water Filtre de douche AWP1775 avec 3 cartouches, Chrome, 50 000 L",
+    "shortName": "Philips AWP1775 (3 cartouches)",
+    "brand": "Philips Water",
+    "categorySlug": "filtres-douche",
+    "roleBadge": "Meilleure autonomie (3 cartouches)",
+    "budgetRange": "Entre 50 € et 80 €",
+    "budgetTier": "moyen",
+    "installationType": "douche",
+    "amazonUrl": "https://link.amazon/B0hCibbYO",
+    "image": "/images/filtre-douche-cylindre.webp",
+    "imageAlt": "Filtre de douche cylindrique chromé Philips AWP1775 installé sur un mitigeur de salle de bain",
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "seoTitle": "Philips AWP1775 : avis filtre de douche 50 000 L (3 cartouches)",
+    "seoDescription": "Analyse du filtre de douche Philips Water AWP1775 : pack de 3 cartouches incluses, capacité 50 000 L, réduction du chlore jusqu'à 99 % et pose standard.",
+    "shortSummary": "Un filtre de douche cylindrique chromé livré directement avec 3 cartouches, annoncé pour réduire le chlore jusqu'à 99 % sur une capacité de 50 000 L.",
+    "keyStrengths": [
+      "Pack incluant 3 cartouches dès l'achat pour une longue autonomie",
+      "Réduction du chlore annoncée jusqu'à 99 % et capacité totale de 50 000 L"
+    ],
+    "cardSpecs": [
+      "Autonomie : 50 000 L (3 cartouches)",
+      "Réduction chlore : jusqu'à 99 %"
+    ],
+    "keyMetrics": [
+      {
+        "label": "Capacité annoncée",
+        "value": "50 000 L",
+        "detail": "Par cartouche selon fiche"
+      },
+      {
+        "label": "Cartouches incluses",
+        "value": "3 unités",
+        "detail": "Incluses dans le pack"
+      },
+      {
+        "label": "Réduction chlore",
+        "value": "Jusqu'à 99 %",
+        "detail": "Donnée fabricant Philips"
+      },
+      {
+        "label": "Design",
+        "value": "Cylindre chrome",
+        "detail": "Raccords standards"
+      }
+    ],
+    "pros": [
+      "3 cartouches incluses dès la boîte, excellent calcul sur le coût sur 18 à 24 mois",
+      "Silhouette cylindrique fine qui passe mieux près du mur qu'un boîtier large",
+      "Réduction du chlore annoncée jusqu'à 99 % et grande capacité de 50 000 L",
+      "Installation facile compatible avec les raccords de douche standards"
+    ],
+    "cons": [
+      "Allonge légèrement la descente sous le mitigeur (à vérifier sur une baignoire basse)",
+      "Comme tout filtre de douche, n'adoucit pas totalement l'eau très calcaire",
+      "Finition chromée sensible aux traces de gouttes si non essuyée"
+    ],
+    "chooseIf": [
+      "Vous voulez le meilleur coût de revient sur 2 ans grâce aux 3 cartouches incluses dans le pack",
+      "Vous préférez un cylindre chromé fin et discret sur votre mitigeur"
+    ],
+    "avoidIf": [
+      "Votre sortie de mitigeur est très basse au-dessus du rebord de la baignoire",
+      "Vous cherchez un traitement anti-calcaire intégral pour toute la maison"
+    ],
+    "technicalAnalysis": [
+      "Le Philips Water AWP1775 apporte une réponse pragmatique au coût caché des filtres de douche : le pack inclut directement 3 cartouches, avec une capacité annoncée de 50 000 litres et une réduction du chlore jusqu'à 99 %. Pour un foyer de 2 à 4 personnes, cela couvre une longue période sans avoir à recommander de consommables.",
+      "Sa forme cylindrique élancée en finition chrome s'intègre plus facilement près d'un mur carrelé qu'un filtre sphérique large. Il se visse sur les raccords standards sans outil spécialisé, puis s'ouvre simplement par le corps pour remplacer la cartouche interne."
+    ],
+    "specsTable": [
+      { "label": "Modèle", "value": "Philips Water AWP1775 (Chrome)" },
+      { "label": "Contenu du pack", "value": "Boîtier filtre + 3 cartouches" },
+      { "label": "Capacité de filtration", "value": "50 000 L" },
+      { "label": "Réduction du chlore", "value": "Jusqu'à 99 % (donnée fabricant)" },
+      { "label": "Installation", "value": "Raccords standards 1/2 pouce, pose facile" },
+      { "label": "Budget indicatif", "value": "Entre 50 € et 80 €" }
+    ],
+    "idealProfile": "Foyer de 2 à 4 personnes cherchant un filtre de douche chromé discret avec le meilleur coût sur la durée grâce aux 3 cartouches incluses.",
+    "authorSynthesis": "Entre l'AquaBliss SF220 et ce Philips AWP1775, le pack de 3 cartouches fait pencher la balance côté budget sur 2 ans, avec en plus un cylindre plus fin le long du mur.",
+    "relatedGuideSlug": "meilleur-filtre-douche-anti-calcaire-peau-sensible",
+    "relatedGuideTitle": "Meilleur filtre de douche anti-calcaire et chlore : comparatif",
+    "faqs": [
+      {
+        "question": "Combien de douches représentent 50 000 litres sur le Philips AWP1775 ?",
+        "answer": "Sur la base d'une douche moyenne de 50 à 60 litres, 50 000 litres correspondent théoriquement à plus de 800 douches, même si un remplacement tous les 4 à 6 mois reste conseillé pour l'hygiène."
+      },
+      {
+        "question": "Le Philips AWP1775 est-il compatible avec un flexible de douche anti-torsion ?",
+        "answer": "Oui, dès lors que le flexible utilise le pas de vis universel 1/2 pouce utilisé sur la quasi-totalité des douches en France."
+      },
+      {
+        "question": "Peut-on utiliser le Philips AWP1775 uniquement sur une colonne de douche fixe ?",
+        "answer": "Il fonctionne aussi bien entre le mitigeur et le flexible d'une douchette à main qu'en amont d'une douche de tête standard filetée 1/2 pouce."
+      }
+    ]
+  }
+]

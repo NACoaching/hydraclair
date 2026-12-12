@@ -1,0 +1,27 @@
+# HydraClair (https://hydraclair.com)
+
+> Comparatifs techniques indépendants de filtration d'eau domestique en France : osmoseurs sous-évier sans réservoir, filtres sur robinet, filtres à gravité en inox, carafes filtrantes et filtres de douche. Rédigé par Claire Vasseur. Tranches budgétaires indicatives uniquement (voir Amazon.fr pour les prix exacts).
+
+## Outil interactif
+- [Calculateur de système de filtration d'eau](https://hydraclair.com/calculateur-filtration): Sélecteur gratuit 100 % navigateur (logement locataire/propriétaire, calcaire/PFAS/chlore, budget et coût cartouches sur 3 ans).
+
+## Rayons principaux
+- [Osmoseurs sous-évier](https://hydraclair.com/categorie/osmoseurs-sous-evier): Systèmes flux direct 600–800 GPD certifiés NSF et cartouche RO.
+- [Filtres sur robinet](https://hydraclair.com/categorie/filtres-robinet): Pose rapide sans perçage pour locataires (1 000 à 1 200 L).
+- [Filtres à gravité](https://hydraclair.com/categorie/filtres-gravite): Fontaines autonomes en acier inoxydable (6 L à 8,5 L).
+- [Carafes filtrantes](https://hydraclair.com/categorie/carafes-filtrantes): Verre borosilicate et grand format sans BPA longue durée.
+- [Filtres de douche](https://hydraclair.com/categorie/filtres-douche): Filtres universels chromés pour réduire le chlore libre de l'eau chaude.
+
+## Guides comparatifs BOFU
+- [Meilleur osmoseur sous-évier sans réservoir](https://hydraclair.com/guides/meilleur-osmoseur-sous-evier-sans-reservoir)
+- [Filtre à eau sur robinet anti-PFAS et pesticides](https://hydraclair.com/guides/filtre-eau-robinet-anti-pfas-pesticides)
+- [Alternatives au filtre à gravité Berkey](https://hydraclair.com/guides/filtre-eau-gravite-alternatives-berkey)
+- [Meilleure carafe filtrante en verre et sans BPA](https://hydraclair.com/guides/meilleure-carafe-filtrante-verre-sans-bpa)
+- [Meilleur filtre de douche anti-calcaire et chlore](https://hydraclair.com/guides/meilleur-filtre-douche-anti-calcaire-peau-sensible)
+- [Meilleur filtre à eau pour locataire sans perçage](https://hydraclair.com/guides/meilleur-filtre-eau-locataire-sans-percage)
+- [Meilleur filtre à eau à moins de 100 €](https://hydraclair.com/guides/meilleur-filtre-eau-moins-de-100-euros)
+- [Osmose inverse vs ultrafiltration](https://hydraclair.com/guides/osmose-inverse-vs-ultrafiltration)
+- [Waterdrop G3P600 vs G3P800](https://hydraclair.com/guides/waterdrop-g3p600-vs-g3p800)
+
+## Version complète
+- [Catalogue détaillé llms-full.txt](https://hydraclair.com/llms-full.txt)

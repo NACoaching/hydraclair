@@ -1,0 +1,265 @@
+[
+  {
+    "slug": "osmoseurs-sous-evier",
+    "name": "Osmoseurs sous-évier",
+    "shortName": "Osmoseurs",
+    "seoTitle": "Osmoseur sous-évier sans réservoir : comparatif technique 2026",
+    "seoDescription": "Comparez nos osmoseurs sous-évier à flux direct (600 à 800 GPD) et cartouches RO : certifications NSF, ratio eau pure/rejet et coût d'entretien.",
+    "heroIntro": "Les osmoseurs sous-évier à flux direct filtrent l'eau du robinet à travers une membrane très fine sans cuve encombrante. Ce rayon rassemble les systèmes complets et les cartouches de remplacement vérifiées pour estimer aussi votre budget sur la durée.",
+    "usageProfile": "Propriétaires ou foyers consommant beaucoup d'eau filtrée, disposant d'un emplacement sous évier et d'une prise électrique à proximité.",
+    "image": "/images/osmoseur-flux-direct.webp",
+    "imageAlt": "Osmoseur sous-évier compact sans réservoir avec robinet dédié en inox dans une cuisine lumineuse",
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "filterKeyLabel": "Type d'équipement",
+    "buyingGuideTitle": "Comment choisir un osmoseur sous-évier sans se tromper",
+    "buyingGuideIntro": "Un osmoseur représente un investissement durable : au-delà du débit annoncé en GPD, trois paramètres techniques déterminent la satisfaction au quotidien.",
+    "buyingCriteria": [
+      {
+        "title": "Débit réel (GPD) et absence de réservoir",
+        "description": "Un modèle sans réservoir de 600 GPD remplit une carafe bien plus vite qu'un 400 GPD tout en supprimant le risque d'eau stagnante dans une cuve."
+      },
+      {
+        "title": "Ratio eau pure / eau rejetée",
+        "description": "Privilégiez un ratio d'au moins 2:1 (deux verres filtrés pour un verre rejeté) ou 3:1 sur les modèles haut débit pour limiter la consommation d'eau."
+      },
+      {
+        "title": "Certifications NSF/ANSI vérifiables",
+        "description": "Les normes NSF 42 (goût/chlore), 53 (contaminants ciblés), 58 (osmose inverse) et 372 (matériaux sans plomb) offrent des repères factuels fiables."
+      },
+      {
+        "title": "Disponibilité et rythme des cartouches",
+        "description": "Vérifiez la fréquence de remplacement de la membrane RO (souvent 24 mois) et des préfiltres afin de calculer votre budget annuel réel."
+      }
+    ],
+    "relatedGuideSlugs": [
+      "meilleur-osmoseur-sous-evier-sans-reservoir",
+      "waterdrop-g3p600-vs-g3p800",
+      "osmose-inverse-vs-ultrafiltration"
+    ],
+    "faqs": [
+      {
+        "question": "Faut-il percer le plan de travail pour installer un osmoseur sous-évier ?",
+        "answer": "La plupart des osmoseurs flux direct incluent un robinet dédié indépendant qui nécessite un perçage de l'évier ou du plan de travail, sauf si vous installez un mitigeur 3 voies compatible."
+      },
+      {
+        "question": "Un osmoseur sans réservoir a-t-il besoin d'une prise électrique ?",
+        "answer": "Oui, les modèles à flux direct 600 ou 800 GPD intègrent une pompe booster électrique pour maintenir un débit confortable sans cuve pressurisée."
+      },
+      {
+        "question": "Peut-on installer un osmoseur sous-évier quand on est locataire ?",
+        "answer": "C'est possible seulement avec l'accord du propriétaire si un perçage est nécessaire. Sans travaux, un filtre sur robinet ou un filtre à gravité reste plus simple à démonter en fin de bail."
+      }
+    ]
+  },
+  {
+    "slug": "filtres-robinet",
+    "name": "Filtres sur robinet",
+    "shortName": "Filtres robinet",
+    "seoTitle": "Filtre à eau sur robinet : comparatif technique et certifications",
+    "seoDescription": "Sélection de filtres à eau sur robinet sans perçage : installation rapide pour locataires, capacité en litres, réduction du chlore et certifications NSF.",
+    "heroIntro": "Le filtre sur robinet se visse directement à la place du mousseur en quelques minutes, sans perçage ni outil lourd. C'est la solution la plus pragmatique pour filtrer l'eau de boisson et de cuisson en appartement.",
+    "usageProfile": "Locataires, petits espaces et foyers qui veulent de l'eau filtrée instantanément au robinet avec un budget d'entrée contenu.",
+    "image": "/images/filtre-robinet-blanc.webp",
+    "imageAlt": "Filtre à eau compact monté sur un robinet de cuisine versant de l'eau claire dans un verre",
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "filterKeyLabel": "Capacité de filtration",
+    "buyingGuideTitle": "Comment choisir un filtre à eau sur robinet",
+    "buyingGuideIntro": "Tous les filtres sur robinet ne filtrent pas les mêmes substances et ne s'adaptent pas à tous les mitigeurs. Contrôlez ces quatre points avant de commander.",
+    "buyingCriteria": [
+      {
+        "title": "Compatibilité du filetage de robinet",
+        "description": "Ces systèmes conviennent aux robinets standards à mousseur dévissable (adaptateurs fournis), mais rarement aux douchettes extractibles ou becs carrés."
+      },
+      {
+        "title": "Capacité de la cartouche (en litres)",
+        "description": "Une cartouche donnée pour 1 000 à 1 200 L offre plusieurs mois d'usage pour un foyer de 2 à 3 personnes, ce qui fait nettement baisser le coût au litre."
+      },
+      {
+        "title": "Sélecteur de jet (filtré / non filtré)",
+        "description": "Un levier fiable permet de basculer en eau brute pour la vaisselle afin de ne pas user prématurément le média filtrant."
+      },
+      {
+        "title": "Substances ciblées et certifications",
+        "description": "Selon le média (charbon actif bloc, microfiltration), le filtre cible le chlore, les sédiments, certains métaux ou certains PFAS documentés par le fabricant."
+      }
+    ],
+    "relatedGuideSlugs": [
+      "filtre-eau-robinet-anti-pfas-pesticides",
+      "meilleur-filtre-eau-locataire-sans-percage",
+      "meilleur-filtre-eau-moins-de-100-euros"
+    ],
+    "faqs": [
+      {
+        "question": "Un filtre sur robinet fonctionne-t-il avec l'eau chaude ?",
+        "answer": "Non, l'eau chaude détériore les cartouches au charbon actif et réduit leur efficacité. Il faut toujours basculer sur la position non filtrée avant d'ouvrir l'eau chaude."
+      },
+      {
+        "question": "Comment savoir si mon robinet de cuisine est compatible ?",
+        "answer": "Dévissez le mousseur (aérateur) au bout du bec : si le filetage est rond standard (mâle ou femelle), les adaptateurs fournis avec le filtre conviennent généralement. Les douchettes extractibles sont incompatibles."
+      },
+      {
+        "question": "Un filtre sur robinet supprime-t-il totalement le calcaire ?",
+        "answer": "Non, la majorité des filtres sur robinet au charbon actif améliorent le goût et réduisent le chlore et certains contaminants, mais laissent passer l'essentiel des minéraux responsables du tartre."
+      }
+    ]
+  },
+  {
+    "slug": "filtres-gravite",
+    "name": "Filtres à gravité",
+    "shortName": "Filtres gravité",
+    "seoTitle": "Filtre à eau par gravité en inox : comparatif et alternatives",
+    "seoDescription": "Comparez les filtres à eau par gravité en acier inoxydable (6 L à 8,5 L) : fonctionnement sans électricité ni plomberie et cartouches céramique ou charbon.",
+    "heroIntro": "Les fontaines filtrantes par gravité en acier inoxydable fonctionnent sans branchement ni électricité : l'eau traverse lentement deux cartouches entre la cuve haute et la cuve basse, offrant une grande réserve prête à servir.",
+    "usageProfile": "Familles, locataires ou adeptes d'autonomie qui souhaitent une réserve d'eau filtrée en inox sans toucher à la plomberie.",
+    "image": "/images/filtre-gravite-grand.webp",
+    "imageAlt": "Fontaine de filtration d'eau par gravité en acier inoxydable posée sur un plan de travail clair",
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "filterKeyLabel": "Contenance de la cuve",
+    "buyingGuideTitle": "Comment choisir un filtre à eau par gravité en inox",
+    "buyingGuideIntro": "Avant de poser une fontaine sur votre plan de travail, évaluez la capacité utile, la hauteur sous vos meubles hauts et le type de cartouches incluses.",
+    "buyingCriteria": [
+      {
+        "title": "Contenance adaptée à la taille du foyer",
+        "description": "Un format 6 L suffit pour 1 à 2 personnes en appartement, tandis qu'une cuve de 8,5 L évite les remplissages trop fréquents pour une famille de 3 à 4 personnes."
+      },
+      {
+        "title": "Type de cartouches filtrantes",
+        "description": "Les bougies en céramique avec cœur charbon (type Ultra Sterasyl) sont nettoyables en surface, tandis que les cartouches charbon bloc certifiées NSF visent simplicité et débit régulier."
+      },
+      {
+        "title": "Qualité du robinet de soutirage",
+        "description": "Un robinet en acier inoxydable résiste mieux dans le temps qu'un robinet plastique et limite les risques de fuite au niveau du joint."
+      },
+      {
+        "title": "Encombrement sur le plan de travail",
+        "description": "Mesurez la hauteur disponible sous vos placards muraux : il faut pouvoir retirer le couvercle facilement pour remplir la cuve supérieure."
+      }
+    ],
+    "relatedGuideSlugs": [
+      "filtre-eau-gravite-alternatives-berkey",
+      "meilleur-filtre-eau-locataire-sans-percage"
+    ],
+    "faqs": [
+      {
+        "question": "Combien de temps faut-il pour filtrer une cuve complète par gravité ?",
+        "answer": "La filtration par gravité est volontairement lente (généralement 1 à 3 heures pour une cuve entière selon les cartouches). Le plus simple consiste à remplir la cuve supérieure le soir ou après chaque prélèvement."
+      },
+      {
+        "question": "Un filtre à gravité retire-t-il les minéraux de l'eau ?",
+        "answer": "Non, les filtres à gravité au charbon ou à céramique conservent les minéraux dissous (calcium, magnésium) tout en ciblant le chlore, le goût et les impuretés indiquées par le fabricant."
+      },
+      {
+        "question": "Quel entretien demande une cuve en inox ?",
+        "answer": "Un lavage mensuel des deux cuves à l'eau tiède savonneuse (sans toucher les éléments filtrants avec du détergent) suffit pour éviter le dépôt de calcaire et maintenir une hygiène irréprochable."
+      }
+    ]
+  },
+  {
+    "slug": "carafes-filtrantes",
+    "name": "Carafes filtrantes",
+    "shortName": "Carafes",
+    "seoTitle": "Carafe filtrante verre ou sans BPA : comparatif technique 2026",
+    "seoDescription": "Comparatif des carafes filtrantes en verre et grand format sans BPA : capacité utile, durée des cartouches, réduction du chlore et coût annuel.",
+    "heroIntro": "La carafe filtrante reste la porte d'entrée la plus simple pour améliorer le goût de l'eau du robinet sans aucun montage. Nous comparons ici les formats en verre et grande capacité sans BPA en regardant de près l'autonomie réelle des cartouches.",
+    "usageProfile": "Personnes seules, couples ou petits budgets voulant une eau au goût plus neutre pour la boisson, le thé ou le café, avec un rangement au réfrigérateur.",
+    "image": "/images/carafe-verre.webp",
+    "imageAlt": "Carafe filtrante en verre borosilicate posée sur une table de cuisine claire",
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "filterKeyLabel": "Matériau principal",
+    "buyingGuideTitle": "Comment choisir une carafe filtrante durable",
+    "buyingGuideIntro": "Derrière un achat d'entrée de gamme, le vrai critère d'une carafe filtrante est le matériau du corps et le rythme de changement des cartouches.",
+    "buyingCriteria": [
+      {
+        "title": "Verre vs plastique sans BPA",
+        "description": "Le verre borosilicate ne retient ni odeurs ni rayures, mais il est plus lourd et fragile qu'un corps léger sans BPA."
+      },
+      {
+        "title": "Autonomie réelle des cartouches",
+        "description": "Certaines cartouches se remplacent tous les 30 jours (environ 150 L), tandis que des formats longue durée montent jusqu'à 3 mois pour espacer les rachats."
+      },
+      {
+        "title": "Capacité totale vs volume filtré utile",
+        "description": "Une carafe de 2,5 L offre souvent autour de 1,5 L d'eau filtrée disponible immédiatement ; un format 3,5 L limite les allers-retours au robinet."
+      },
+      {
+        "title": "Encombrement porte de réfrigérateur",
+        "description": "Vérifiez la largeur du socle si vous souhaitez conserver votre eau filtrée au frais dans la porte du frigo."
+      }
+    ],
+    "relatedGuideSlugs": [
+      "meilleure-carafe-filtrante-verre-sans-bpa",
+      "meilleur-filtre-eau-moins-de-100-euros",
+      "meilleur-filtre-eau-locataire-sans-percage"
+    ],
+    "faqs": [
+      {
+        "question": "Pourquoi faut-il conserver une carafe filtrante au frais ?",
+        "answer": "Une fois le chlore réduit, l'eau filtrée ne bénéficie plus de son effet bactériostatique. La garder au réfrigérateur et la consommer sous 24 à 48 heures évite le développement de micro-organismes."
+      },
+      {
+        "question": "Peut-on passer une carafe filtrante au lave-vaisselle ?",
+        "answer": "Le corps en verre passe généralement au lave-vaisselle après retrait de la cartouche et du couvercle électronique, tandis que les modèles avec poignée en bois doivent être lavés à la main."
+      },
+      {
+        "question": "Faut-il jeter les deux premières carafes avec une cartouche neuve ?",
+        "answer": "Oui, ce rinçage initial évacue les fines particules de charbon actif issues du transport et prépare la cartouche pour un débit normal."
+      }
+    ]
+  },
+  {
+    "slug": "filtres-douche",
+    "name": "Filtres de douche",
+    "shortName": "Filtres douche",
+    "seoTitle": "Filtre de douche anti-calcaire et chlore : comparatif technique",
+    "seoDescription": "Comparez les filtres de douche universels en chrome (cartouche multi-étages ou grande capacité 50 000 L) : montage sans outil et entretien.",
+    "heroIntro": "Un filtre de douche se visse en quelques minutes entre le mitigeur et le flexible (ou avant le pommeau) pour réduire le chlore libre et les sédiments dans l'eau chaude. Idéal en zone d'eau chlorée ou calcaire, sans intervention de plombier.",
+    "usageProfile": "Locataires et propriétaires cherchant un montage universel sans outil pour adoucir le confort de douche face à une eau très chlorée.",
+    "image": "/images/filtre-douche-multi.webp",
+    "imageAlt": "Filtre de douche chromé installé dans une salle de bain lumineuse aux tons minéraux",
+    "publishedAt": "2026-12-12",
+    "updatedAt": "2026-12-12",
+    "filterKeyLabel": "Format de cartouche",
+    "buyingGuideTitle": "Comment choisir un filtre de douche efficace",
+    "buyingGuideIntro": "L'eau de douche étant chaude et sous pression, tous les médias filtrants ne réagissent pas de la même manière. Voici les critères concrets à vérifier.",
+    "buyingCriteria": [
+      {
+        "title": "Média filtrant adapté à l'eau chaude",
+        "description": "Le charbon actif seul perd en efficacité dans l'eau très chaude ; les cartouches combinant sulfite de calcium, KDF ou médias multi-étages tiennent mieux la température."
+      },
+      {
+        "title": "Capacité et nombre de cartouches incluses",
+        "description": "Un pack incluant 3 cartouches ou une capacité annoncée de 50 000 L réduit immédiatement le coût d'entretien sur la première année."
+      },
+      {
+        "title": "Maintien de la pression de douche",
+        "description": "Un corps bien dimensionné préserve un débit agréable, à condition de rincer la cartouche neuve avant la première utilisation."
+      },
+      {
+        "title": "Raccord universel 1/2 pouce",
+        "description": "Vérifiez la compatibilité avec les flexibles standards 1/2\" et prévoyez un peu de ruban téflon pour garantir l'étanchéité du pas de vis."
+      }
+    ],
+    "relatedGuideSlugs": [
+      "meilleur-filtre-douche-anti-calcaire-peau-sensible",
+      "meilleur-filtre-eau-moins-de-100-euros"
+    ],
+    "faqs": [
+      {
+        "question": "Un filtre de douche remplace-t-il un adoucisseur d'eau complet ?",
+        "answer": "Non. Un filtre de douche réduit très efficacement le chlore et certains sédiments, mais il n'élimine pas le calcium et le magnésium dissous comme le fait un adoucisseur à résine sur l'arrivée générale."
+      },
+      {
+        "question": "Où se visse un filtre de douche : au mitigeur ou au pommeau ?",
+        "answer": "La plupart des modèles universels s'installent entre la sortie du mitigeur et le flexible de douche, ou entre le bras mural et une douche de tête fixe."
+      },
+      {
+        "question": "À quelle fréquence remplacer la cartouche d'un filtre de douche ?",
+        "answer": "En moyenne tous les 4 à 6 mois selon le nombre de personnes dans le foyer et la dureté locale de l'eau, ou dès que l'odeur de chlore revient."
+      }
+    ]
+  }
+]

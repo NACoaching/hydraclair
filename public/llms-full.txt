@@ -1,0 +1,21 @@
+# HydraClair — Référence complète (llms-full.txt)
+
+Site : https://hydraclair.com
+Auteur : Claire Vasseur
+Dernière mise à jour : 2026-12-12
+Note : En tant que Partenaire Amazon, HydraClair réalise un bénéfice sur les achats remplissant les conditions requises. Aucun prix fixe ni note marchande n'est reproduit ; uniquement des tranches budgétaires indicatives et des spécifications constructeurs vérifiées.
+
+## Fiches techniques vérifiées (12 références)
+
+1. Waterdrop G3P600 (https://hydraclair.com/waterdrop-g3p600) — Osmoseur sous-évier sans réservoir, 600 GPD, ratio eau pure/rejet 2:1, certifications NSF/ANSI 42, 53, 58 et 372, robinet LED TDS. Budget indicatif : Entre 350 € et 580 €.
+2. Waterdrop G3P800 (https://hydraclair.com/waterdrop-g3p800) — Osmoseur sous-évier sans réservoir haut débit, 800 GPD, ratio eau pure/rejet 3:1, certifications NSF 42, 53, 58 et 372, robinet LED intelligent. Budget indicatif : Entre 750 € et 850 €.
+3. Waterdrop G2MRO Cartouche (https://hydraclair.com/waterdrop-g2mro-cartouche) — Cartouche de remplacement RO pour système Waterdrop G2 400 GPD, membrane 0,0001 µm, réduction TDS > 90 %, durée 2 ans, pose en 3 secondes sans outil. Budget indicatif : Entre 80 € et 100 €.
+4. BRITA ON TAP V (https://hydraclair.com/brita-on-tap-v) — Filtre sur robinet sans outil avec 5 adaptateurs, 1 filtre inclus, bascule eau filtrée/douchette, indicateur calendrier, réduit certains PFAS. Budget indicatif : Entre 25 € et 45 €.
+5. Waterdrop FC-01 (https://hydraclair.com/waterdrop-fc-01) — Filtre sur robinet finition argent, certifié NSF 42 & 372, capacité jusqu'à 1 200 L, réduit chlore, plomb et fluorure. Budget indicatif : Moins de 35 €.
+6. Philips Water AWP3703/10 Ontap (https://hydraclair.com/philips-awp3703-ontap) — Microfiltration sur robinet compacte, capacité 1 000 L, réduit chlore et sédiments. Budget indicatif : Moins de 30 €.
+7. British Berkefeld 8,5 L Ultra Sterasyl (https://hydraclair.com/british-berkefeld-8-5l) — Système par gravité en acier inoxydable (Doulton), 8,5 L, 2 cartouches Ultra Sterasyl, sans électricité ni plomberie, conserve les minéraux. Budget indicatif : Entre 260 € et 330 €.
+8. Phoenix Gravity 6 L (https://hydraclair.com/phoenix-gravity-6l) — Système par gravité en acier inoxydable 6 litres, certifié NSF/ANSI 42 et 372, 2 cartouches Smart Carbon et robinet acier inox inclus. Budget indicatif : Entre 170 € et 210 €.
+9. BRITA Carafe en Verre 2,5 L (https://hydraclair.com/brita-carafe-verre-2-5l) — Carafe filtrante en verre borosilicate 2,5 L, livrée avec 3 cartouches MAXTRA PRO Pure Performance et voyant Smart Light LED. Budget indicatif : Entre 55 € et 75 €.
+10. Waterdrop PT-04W Chubby 3,5 L (https://hydraclair.com/waterdrop-chubby-3-5l) — Carafe filtrante sans BPA 3,5 L avec poignée bois solide, certifiée NSF, filtre longue durée 3 mois / 200 gallons (~757 L). Budget indicatif : Moins de 30 €.
+11. AquaBliss SF220 Chrome (https://hydraclair.com/aquabliss-sf220) — Filtre de douche universel multi-étages chromé, cartouche remplaçable (~6 mois), pose sans outil en 2 minutes. Budget indicatif : Entre 45 € et 65 €.
+12. Philips Water AWP1775 (https://hydraclair.com/philips-awp1775-douche) — Filtre de douche cylindrique chromé livré avec 3 cartouches, capacité 50 000 L, réduction du chlore jusqu'à 99 %, raccords standards. Budget indicatif : Entre 50 € et 80 €.

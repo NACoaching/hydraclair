@@ -1,0 +1,41 @@
+url,page_type,phase,intent,primary_keyword,bofu_format,notes
+/,homepage,V1,COMMERCIAL,filtration eau maison comparatif,Hub principal,Accueil éditorial + accès aux 5 rayons et au calculateur
+/calculateur-filtration,tool,V1,COMMERCIAL,calculateur filtre eau maison,Mini-outil interactif,Outil 100% navigateur (logement + besoin + budget) qui route vers les guides/catégories
+/categorie/osmoseurs-sous-evier,category,V1,COMMERCIAL,osmoseur sous evier,Catégorie,Rayon principal fort panier (osmoseurs flux direct + cartouche RO)
+/categorie/filtres-robinet,category,V1,COMMERCIAL,filtre eau robinet,Catégorie,Rayon locataires et installation rapide sans perçage
+/categorie/filtres-gravite,category,V1,COMMERCIAL,filtre eau par gravite,Catégorie,Rayon autonomie inox sur comptoir sans branchement
+/categorie/carafes-filtrantes,category,V1,COMMERCIAL,carafe filtrante,Catégorie,Rayon entrée de gamme verre et sans BPA
+/categorie/filtres-douche,category,V1,COMMERCIAL,filtre douche anti calcaire,Catégorie,Rayon douche et entretien peau/cheveux
+/guides/meilleur-osmoseur-sous-evier-sans-reservoir,guide,V1,COMMERCIAL,meilleur osmoseur sous evier sans reservoir,Meilleur X pour usage/espace,Page stratégique #1 (flux direct compact sous évier)
+/guides/filtre-eau-robinet-anti-pfas-pesticides,guide,V1,COMMERCIAL,filtre eau robinet anti pfas pesticides,Meilleur X pour problème précis,Page stratégique #2 (angle PFAS/pesticides vérifié par certifications)
+/guides/filtre-eau-gravite-alternatives-berkey,guide,V1,COMMERCIAL,alternative filtre berkey,Alternatives à marque leader,Page stratégique #3 (British Berkefeld 8.5L et Phoenix Gravity 6L)
+/guides/meilleure-carafe-filtrante-verre-sans-bpa,guide,V1,COMMERCIAL,carafe filtrante verre sans bpa,Meilleur X pour problème précis,Angle matériaux sains verre/sans BPA (Brita Verre vs Waterdrop Chubby)
+/guides/meilleur-filtre-douche-anti-calcaire-peau-sensible,guide,V1,COMMERCIAL,meilleur filtre douche anti calcaire peau sensible,Meilleur X pour public précis,Page stratégique #4 (AquaBliss SF220 et Philips AWP1775)
+/guides/meilleur-filtre-eau-locataire-sans-percage,guide,V1,COMMERCIAL,filtre eau appartement locataire sans percage,Meilleur X pour public précis,Angle différenciant fort (zéro travaux)
+/guides/meilleur-filtre-eau-moins-de-100-euros,guide,V1,COMMERCIAL,meilleur filtre eau moins de 100 euros,Meilleur X sous budget,Angle petit budget + coût cartouches maîtrisé
+/guides/osmose-inverse-vs-ultrafiltration,guide,V1,COMMERCIAL,osmose inverse vs ultrafiltration,X vs Y,Duel technologique BOFU à forte valeur GEO
+/guides/waterdrop-g3p600-vs-g3p800,guide,V1,COMMERCIAL,waterdrop g3p600 vs g3p800,X vs Y,Duel de deux osmoseurs flux direct Waterdrop (600 GPD vs 800 GPD)
+/waterdrop-g3p600,product,V1,TRANSACTIONAL,waterdrop g3p600 avis technique,Avis technique / Fiche complète X,Waterdrop G3P600 Système d'Osmose Inverse 600 GPD
+/waterdrop-g3p800,product,V1,TRANSACTIONAL,waterdrop g3p800 avis technique,Avis technique / Fiche complète X,Waterdrop G3P800 Osmoseur Inverse 800 GPD à Débit Rapide
+/waterdrop-g2mro-cartouche,product,V1,TRANSACTIONAL,waterdrop g2mro filtre remplacement avis,Avis technique / Fiche complète X,Waterdrop G2MRO Filtre de remplacement pour système RO G2 400 GPD
+/brita-on-tap-v,product,V1,TRANSACTIONAL,brita on tap v filtre robinet avis,Avis technique / Fiche complète X,BRITA système de filtration sur robinet ON TAP V
+/waterdrop-fc-01,product,V1,TRANSACTIONAL,waterdrop fc-01 robinet filtrant avis,Avis technique / Fiche complète X,Waterdrop FC-01 Robinet Filtrant certifié NSF 372
+/philips-awp3703-ontap,product,V1,TRANSACTIONAL,philips awp3703 ontap avis,Avis technique / Fiche complète X,Philips Water Filtre à Eau sur Robinet AWP3703/10 Ontap
+/british-berkefeld-8-5l,product,V1,TRANSACTIONAL,british berkefeld 8.5 l ultra sterasyl avis,Avis technique / Fiche complète X,British Berkefeld Système de filtration par gravité Ultra Sterasyl 8.5 L
+/phoenix-gravity-6l,product,V1,TRANSACTIONAL,phoenix gravity 6 litres avis,Avis technique / Fiche complète X,Phoenix Gravity 6 litres certifié NSF/ANSI 42 et 372
+/brita-carafe-verre-2-5l,product,V1,TRANSACTIONAL,carafe filtrante verre brita maxtra avis,Avis technique / Fiche complète X,Carafe Filtrante en Verre BRITA MAXTRA 2.5 L (3 cartouches)
+/waterdrop-chubby-3-5l,product,V1,TRANSACTIONAL,waterdrop chubby pt-04w carafe avis,Avis technique / Fiche complète X,Waterdrop PT-04W Chubby Carafe Filtrante 3.5 L Poignée Bois
+/aquabliss-sf220,product,V1,TRANSACTIONAL,aquabliss sf220 filtre douche avis,Avis technique / Fiche complète X,AquaBliss SF220 Filtre de douche universel multi-étages
+/philips-awp1775-douche,product,V1,TRANSACTIONAL,philips awp1775 filtre douche avis,Avis technique / Fiche complète X,Philips Water Filtre de douche AWP1775 avec 3 cartouches
+/a-propos,static,V1,INFORMATIONAL,a propos hydraclair methodologie,Institutionnel,Présentation Claire Vasseur et méthodologie de comparaison
+/contact,static,V1,INFORMATIONAL,contact hydraclair,Institutionnel,Page contact
+/mentions-legales,static,V1,INFORMATIONAL,mentions legales hydraclair,Institutionnel,Mentions légales + clause Partenaire Amazon obligatoire
+/politique-confidentialite,static,V1,INFORMATIONAL,politique confidentialite hydraclair,Institutionnel,Confidentialité et cookies
+/guides/carafe-filtrante-anti-nitrates,guide,V2,COMMERCIAL,carafe filtrante anti nitrates efficace,Meilleur X pour problème précis,Ajout progressif après signaux Search Console
+/guides/cout-annuel-cartouches-filtration-eau,guide,V2,INFORMATIONAL,cout annuel cartouches filtre eau,Ressource chiffrée,Page baromètre coût sur 3 ans pour capter des backlinks
+/guides/filtre-gravite-vs-osmoseur-sous-evier,guide,V2,COMMERCIAL,filtre gravite vs osmoseur sous evier,X vs Y,Duel d'usages pour capter l'hésitation entre autonomie et sous-évier
+/guides/filtre-eau-robinet-anti-calcaire,guide,V2,COMMERCIAL,filtre robinet anti calcaire efficace,Meilleur X pour problème précis,Angle spécifique eau dure
+/guides/entretien-changement-cartouche-osmoseur,guide,V2,INFORMATIONAL,quand changer cartouche osmoseur,Informationnel,Support au cluster osmoseurs
+/guides/meilleur-filtre-a-eau,guide,LATER,COMMERCIAL,meilleur filtre a eau,Générique,Requête tête de traîne trop concurrentielle pour un domaine neuf
+/guides/purificateur-eau,guide,LATER,COMMERCIAL,purificateur eau maison,Générique,Requête trop large et disputée en V1
+/guides/adoucisseur-eau-maison,guide,LATER,COMMERCIAL,adoucisseur eau maison,Générique,Hors périmètre V1 (plomberie lourde)

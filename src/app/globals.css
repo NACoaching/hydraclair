@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-mineral: #F7FAFC;
+  --color-petrol: #0F4C5C;
+  --color-petrol-dark: #0A3642;
+  --color-aqua: #0EA5A4;
+  --color-aqua-dark: #0B8786;
+  --color-aqua-soft: #E6F7F7;
+  --color-slate-ink: #1E293B;
+  --color-slate-muted: #475569;
+  --font-heading: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-body: var(--font-source-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  background-color: #F7FAFC;
+  color: #1E293B;
+  font-family: var(--font-body);
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-heading);
+  color: #0F4C5C;
+}
+
+.guide-prose h2 {
+  font-size: 1.5rem;
+  line-height: 1.3;
+  font-weight: 700;
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+  color: #0F4C5C;
+}
+
+.guide-prose h3 {
+  font-size: 1.15rem;
+  line-height: 1.4;
+  font-weight: 700;
+  margin-top: 1.35rem;
+  margin-bottom: 0.5rem;
+  color: #0F4C5C;
+}
+
+.guide-prose p {
+  margin-bottom: 1rem;
+  line-height: 1.75;
+  color: #334155;
+}
+
+.guide-prose a {
+  color: #0F4C5C;
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: #0EA5A4;
+  text-underline-offset: 3px;
+}
+
+.guide-prose a:hover {
+  color: #0B8786;
+}
+
+.guide-table-scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
