@@ -6,7 +6,7 @@ export const SITE_CONFIG = {
   tagline: "Comparatifs techniques de filtration d'eau domestique",
   domain: normalizedDomain,
   productionDomain: "https://hydraclair.com",
-  email: "contact@hydraclair.com",
+  email: "contact.nacoaching@gmail.com",
   locale: "fr_FR",
   language: "fr",
   publishedYear: 2026,

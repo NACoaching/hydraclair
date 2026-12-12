@@ -9,6 +9,13 @@ export const metadata: Metadata = {
   description:
     "Contactez la rédaction d'HydraClair pour signaler une évolution technique sur une fiche produit ou poser une question sur nos comparatifs.",
   alternates: { canonical: pageUrl },
+  openGraph: {
+    title: "Contact — HydraClair",
+    description: "Contactez la rédaction d'HydraClair par e-mail.",
+    url: pageUrl,
+    type: "website",
+    images: [{ url: `${SITE_CONFIG.domain}${SITE_CONFIG.ogImage}`, width: 1200, height: 630 }],
+  },
 };
 
 export default function ContactPage() {

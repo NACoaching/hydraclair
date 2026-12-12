@@ -9,8 +9,16 @@ const pageUrl = `${SITE_CONFIG.domain}/a-propos`;
 export const metadata: Metadata = {
   title: "À propos d'HydraClair & méthodologie de comparaison",
   description:
-    "Découvrez la démarche éditoriale d'HydraClair, portée par Claire Vasseur : analyse des fiches techniques, certifications NSF/ANSI et transparence affiliation.",
+    "La démarche éditoriale d'HydraClair par Claire Vasseur : analyse des fiches techniques, certifications NSF/ANSI et transparence affiliation.",
   alternates: { canonical: pageUrl },
+  openGraph: {
+    title: "À propos d'HydraClair & méthodologie",
+    description:
+      "La démarche éditoriale d'HydraClair : fiches techniques, certifications NSF et transparence.",
+    url: pageUrl,
+    type: "website",
+    images: [{ url: `${SITE_CONFIG.domain}${SITE_CONFIG.ogImage}`, width: 1200, height: 630 }],
+  },
 };
 
 export default function AboutPage() {

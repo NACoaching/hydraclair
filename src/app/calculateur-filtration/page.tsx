@@ -19,6 +19,18 @@ export const metadata: Metadata = {
       "Sélecteur gratuit sans inscription : logement, calcaire, PFAS, budget et estimation du rythme des cartouches.",
     url: pageUrl,
     type: "website",
+    images: [
+      {
+        url: `${SITE_CONFIG.domain}${SITE_CONFIG.ogImage}`,
+        width: 1200,
+        height: 630,
+        alt: "Calculateur de système de filtration d'eau HydraClair",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    images: [`${SITE_CONFIG.domain}${SITE_CONFIG.ogImage}`],
   },
 };
 

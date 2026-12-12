@@ -8,8 +8,15 @@ const pageUrl = `${SITE_CONFIG.domain}/mentions-legales`;
 export const metadata: Metadata = {
   title: "Mentions légales — HydraClair",
   description:
-    "Mentions légales du site HydraClair : édition, hébergement Cloudflare Pages, propriété intellectuelle et mention Partenaire Amazon.",
+    "Mentions légales du site HydraClair : édition, hébergement Cloudflare Pages, RGPD, propriété intellectuelle et mention Partenaire Amazon.",
   alternates: { canonical: pageUrl },
+  openGraph: {
+    title: "Mentions légales — HydraClair",
+    description: "Mentions légales et transparence affiliation d'HydraClair.",
+    url: pageUrl,
+    type: "website",
+    images: [{ url: `${SITE_CONFIG.domain}${SITE_CONFIG.ogImage}`, width: 1200, height: 630 }],
+  },
 };
 
 export default function LegalPage() {
@@ -72,6 +79,18 @@ export default function LegalPage() {
             Les contenus publiés sur HydraClair ont une vocation strictement
             informative et technique. Ils ne constituent ni un conseil médical
             ni un diagnostic de potabilité de votre réseau d&apos;eau.
+          </p>
+        </section>
+
+        <section>
+          <h2 className="text-lg font-bold text-[#0F4C5C]">
+            5. Données personnelles &amp; RGPD
+          </h2>
+          <p className="mt-2 text-sm leading-relaxed text-slate-700">
+            HydraClair ne collecte aucune donnée personnelle nominative via des
+            comptes utilisateurs et n&apos;utilise aucun cookie publicitaire.
+            Pour plus de détails ou exercer vos droits RGPD, consultez notre
+            politique de confidentialité ou écrivez à {SITE_CONFIG.email}.
           </p>
         </section>
       </div>

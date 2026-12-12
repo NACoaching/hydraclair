@@ -21,12 +21,9 @@ const sourceSans = Source_Sans_3({
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_CONFIG.domain),
-  title: {
-    default: `${SITE_CONFIG.name} — ${SITE_CONFIG.tagline}`,
-    template: `%s | ${SITE_CONFIG.name}`,
-  },
+  title: `${SITE_CONFIG.name} — Filtration d'eau domestique : comparatifs 2026`,
   description:
-    "Comparatifs techniques indépendants d'osmoseurs sous-évier, filtres sur robinet, filtres à gravité, carafes et filtres de douche. Certifications NSF et coût sur 3 ans.",
+    "Comparatifs techniques indépendants d'osmoseurs sous-évier, filtres sur robinet, filtres à gravité, carafes et filtres de douche. Certifications NSF.",
   openGraph: {
     type: "website",
     locale: SITE_CONFIG.locale,
@@ -39,6 +36,10 @@ export const metadata: Metadata = {
         alt: `${SITE_CONFIG.name} — Comparatifs de filtration d'eau domestique`,
       },
     ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    images: [`${SITE_CONFIG.domain}${SITE_CONFIG.ogImage}`],
   },
   robots: {
     index: true,

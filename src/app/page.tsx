@@ -7,15 +7,27 @@ import { ProductCard } from "@/components/ProductCard";
 import { AffiliateDisclaimer } from "@/components/AffiliateDisclaimer";
 
 export const metadata: Metadata = {
-  title: `${SITE_CONFIG.name} — Filtration d'eau domestique : comparatifs techniques 2026`,
+  title: "Filtration d'eau domestique : comparatifs 2026 | HydraClair",
   description:
     "Comparez osmoseurs sous-évier, filtres sur robinet, filtres à gravité, carafes et filtres de douche. Certifications NSF, coût sur 3 ans et calculateur gratuit.",
   openGraph: {
-    title: `${SITE_CONFIG.name} — Comparatifs techniques de filtration d'eau`,
+    title: "Filtration d'eau domestique : comparatifs 2026 | HydraClair",
     description:
       "Osmoseurs sans réservoir, filtres robinet anti-PFAS, fontaines inox et carafes : guides factuels sans marketing.",
     url: `${SITE_CONFIG.domain}/`,
     type: "website",
+    images: [
+      {
+        url: `${SITE_CONFIG.domain}${SITE_CONFIG.ogImage}`,
+        width: 1200,
+        height: 630,
+        alt: "HydraClair — Comparatifs de filtration d'eau domestique",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    images: [`${SITE_CONFIG.domain}${SITE_CONFIG.ogImage}`],
   },
 };
 

@@ -10,6 +10,13 @@ export const metadata: Metadata = {
   description:
     "Politique de confidentialité d'HydraClair : absence de compte utilisateur, fonctionnement local du calculateur et liens affiliés Amazon.",
   alternates: { canonical: pageUrl },
+  openGraph: {
+    title: "Politique de confidentialité — HydraClair",
+    description: "Confidentialité et gestion des données sur HydraClair.",
+    url: pageUrl,
+    type: "website",
+    images: [{ url: `${SITE_CONFIG.domain}${SITE_CONFIG.ogImage}`, width: 1200, height: 630 }],
+  },
 };
 
 export default function PrivacyPage() {

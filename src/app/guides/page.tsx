@@ -11,7 +11,7 @@ const pageUrl = `${SITE_CONFIG.domain}/guides`;
 export const metadata: Metadata = {
   title: "Guides & comparatifs filtration d'eau domestique 2026",
   description:
-    "Tous nos guides comparatifs techniques sur la filtration d'eau : osmoseurs sans réservoir, filtres robinet anti-PFAS, alternatives Berkey, carafes et douche.",
+    "Tous nos guides techniques sur la filtration d'eau : osmoseurs sans réservoir, filtres robinet anti-PFAS, alternatives Berkey, carafes et douche.",
   alternates: { canonical: pageUrl },
   openGraph: {
     title: "Guides & comparatifs filtration d'eau | HydraClair",
@@ -19,6 +19,18 @@ export const metadata: Metadata = {
       "Comparatifs BOFU, duels techniques et arbres de décision par logement.",
     url: pageUrl,
     type: "website",
+    images: [
+      {
+        url: `${SITE_CONFIG.domain}${SITE_CONFIG.ogImage}`,
+        width: 1200,
+        height: 630,
+        alt: "Guides filtration d'eau HydraClair",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    images: [`${SITE_CONFIG.domain}${SITE_CONFIG.ogImage}`],
   },
 };
 

@@ -49,6 +49,16 @@ export async function generateMetadata({
       description: product.seoDescription,
       url,
       type: "article",
+      images: [
+        {
+          url: `${SITE_CONFIG.domain}${product.image}`,
+          alt: product.imageAlt,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      images: [`${SITE_CONFIG.domain}${product.image}`],
     },
   };
 }
