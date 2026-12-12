@@ -33,11 +33,17 @@ export function Header() {
               <Link
                 key={cat.slug}
                 href={`/categorie/${cat.slug}`}
-                className="rounded-lg px-3 py-2 text-sm font-semibold text-slate-700 hover:bg-[#E6F7F7] hover:text-[#0F4C5C] transition-colors"
+                className="rounded-lg px-2.5 py-2 text-sm font-semibold text-slate-700 hover:bg-[#E6F7F7] hover:text-[#0F4C5C] transition-colors"
               >
                 {cat.shortName}
               </Link>
             ))}
+            <Link
+              href="/guides"
+              className="rounded-lg px-2.5 py-2 text-sm font-bold text-[#0F4C5C] hover:bg-[#E6F7F7] transition-colors"
+            >
+              Guides
+            </Link>
           </nav>
 
           <Link
@@ -62,6 +68,12 @@ export function Header() {
               {cat.shortName}
             </Link>
           ))}
+          <Link
+            href="/guides"
+            className="shrink-0 rounded-full border border-[#0EA5A4] bg-[#E6F7F7] px-3 py-1 text-xs font-bold text-[#0F4C5C]"
+          >
+            Guides
+          </Link>
         </nav>
       </div>
     </header>

@@ -15,6 +15,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1.0,
     },
     {
+      url: `${baseUrl}/guides`,
+      lastModified: SITE_CONFIG.lastGlobalUpdate,
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
+    {
       url: `${baseUrl}/calculateur-filtration`,
       lastModified: SITE_CONFIG.lastGlobalUpdate,
       changeFrequency: "monthly",

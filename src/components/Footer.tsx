@@ -44,6 +44,14 @@ export function Footer() {
               ))}
               <li>
                 <Link
+                  href="/guides"
+                  className="text-slate-200 hover:text-white transition-colors"
+                >
+                  Tous les guides comparatifs
+                </Link>
+              </li>
+              <li>
+                <Link
                   href="/calculateur-filtration"
                   className="font-semibold text-[#5EEAD4] hover:text-white transition-colors"
                 >
