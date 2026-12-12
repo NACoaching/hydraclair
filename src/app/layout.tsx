@@ -60,6 +60,34 @@ export default function RootLayout({
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />
+        {/* Affiliate Pulse Tracker avec exclusion propriétaire */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `
+              (function() {
+                try {
+                  var isLocal = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1';
+                  if (window.location.search) {
+                    var p = new URLSearchParams(window.location.search);
+                    if (p.get('admin') === 'true' || p.get('ignore') === '1' || p.get('ignore_tracker') === 'true') {
+                      localStorage.setItem('outcliq_ignore', 'true');
+                    } else if (p.get('admin') === 'false' || p.get('ignore') === '0') {
+                      localStorage.removeItem('outcliq_ignore');
+                    }
+                  }
+                  if (isLocal || localStorage.getItem('outcliq_ignore') === 'true' || localStorage.getItem('ignore_tracker') === 'true' || localStorage.getItem('admin') === 'true') {
+                    return;
+                  }
+                  var s = document.createElement('script');
+                  s.defer = true;
+                  s.src = "${process.env.NEXT_PUBLIC_TRACKER_URL || "https://affiliate-tracker-nacoachings-projects.vercel.app"}/tracker.js";
+                  s.setAttribute('data-site', 'hydraclair.com');
+                  document.head.appendChild(s);
+                } catch (e) {}
+              })();
+            `,
+          }}
+        />
       </body>
     </html>
   );
