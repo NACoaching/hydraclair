@@ -71,13 +71,34 @@
       "Sur le plan technique, sa fiche combine un débit de 600 GPD, un ratio eau pure/rejet de 2:1 et quatre certifications NSF/ANSI (42, 53, 58 et 372). Le robinet intelligent fourni affiche directement la valeur TDS en sortie et signale par voyant l'usure des cartouches, ce qui simplifie la maintenance sur plusieurs années."
     ],
     "specsTable": [
-      { "label": "Technologie", "value": "Osmose inverse sous-évier sans réservoir (flux direct)" },
-      { "label": "Débit annoncé", "value": "600 GPD" },
-      { "label": "Ratio eau pure / eau rejetée", "value": "2:1" },
-      { "label": "Certifications", "value": "NSF/ANSI 42, 53, 58 et 372" },
-      { "label": "Interface", "value": "Robinet dédié avec écran LED (affichage TDS)" },
-      { "label": "Alimentation électrique", "value": "Requise sous l'évier" },
-      { "label": "Budget indicatif", "value": "Entre 350 € et 580 €" }
+      {
+        "label": "Technologie",
+        "value": "Osmose inverse sous-évier sans réservoir (flux direct)"
+      },
+      {
+        "label": "Débit annoncé",
+        "value": "600 GPD"
+      },
+      {
+        "label": "Ratio eau pure / eau rejetée",
+        "value": "2:1"
+      },
+      {
+        "label": "Certifications",
+        "value": "NSF/ANSI 42, 53, 58 et 372"
+      },
+      {
+        "label": "Interface",
+        "value": "Robinet dédié avec écran LED (affichage TDS)"
+      },
+      {
+        "label": "Alimentation électrique",
+        "value": "Requise sous l'évier"
+      },
+      {
+        "label": "Budget indicatif",
+        "value": "Entre 350 € et 580 €"
+      }
     ],
     "idealProfile": "Foyer de 2 à 4 personnes en maison ou appartement en propriété souhaitant remplacer durablement l'eau en bouteille avec un système compact et certifié.",
     "authorSynthesis": "Si vous hésitez entre un osmoseur d'entrée de gamme et le très haut débit, le G3P600 offre le point d'équilibre le plus rationnel : des certifications NSF complètes, un débit déjà très fluide et un budget plus contenu que la version 800 GPD.",
@@ -170,13 +191,34 @@
       "Les certifications NSF 42, 53, 58 et 372 restent au rendez-vous, tout comme le robinet LED affichant le TDS en direct. L'investissement initial plus élevé ne se justifie pleinement que si le volume quotidien d'eau filtrée est conséquent."
     ],
     "specsTable": [
-      { "label": "Technologie", "value": "Osmose inverse sous-évier sans réservoir" },
-      { "label": "Débit annoncé", "value": "800 GPD" },
-      { "label": "Ratio eau pure / eau rejetée", "value": "3:1" },
-      { "label": "Certifications", "value": "NSF/ANSI 42, 53, 58 et 372" },
-      { "label": "Affichage", "value": "Robinet LED intelligent (TDS et statut filtres)" },
-      { "label": "Alimentation électrique", "value": "Requise sous l'évier" },
-      { "label": "Budget indicatif", "value": "Entre 750 € et 850 €" }
+      {
+        "label": "Technologie",
+        "value": "Osmose inverse sous-évier sans réservoir"
+      },
+      {
+        "label": "Débit annoncé",
+        "value": "800 GPD"
+      },
+      {
+        "label": "Ratio eau pure / eau rejetée",
+        "value": "3:1"
+      },
+      {
+        "label": "Certifications",
+        "value": "NSF/ANSI 42, 53, 58 et 372"
+      },
+      {
+        "label": "Affichage",
+        "value": "Robinet LED intelligent (TDS et statut filtres)"
+      },
+      {
+        "label": "Alimentation électrique",
+        "value": "Requise sous l'évier"
+      },
+      {
+        "label": "Budget indicatif",
+        "value": "Entre 750 € et 850 €"
+      }
     ],
     "idealProfile": "Famille nombreuse ou amateurs de cuisine et café/thé utilisant plusieurs litres d'eau faiblement minéralisée chaque jour.",
     "authorSynthesis": "Le G3P800 brille par son ratio 3:1 et son confort de débit. Si le budget ne bloque pas et que vous tirez beaucoup d'eau au quotidien, c'est l'évolution la plus aboutie du G3P600.",
@@ -269,13 +311,34 @@
       "Sa membrane à 0,0001 µm vise une réduction supérieure à 90 % du TDS sur une durée annoncée de 2 ans. Le système de verrouillage sans outil permet de remplacer la cartouche en quelques secondes, puis de lancer un simple cycle de rinçage avant de consommer l'eau."
     ],
     "specsTable": [
-      { "label": "Type de produit", "value": "Cartouche de remplacement (membrane RO uniquement)" },
-      { "label": "Compatibilité", "value": "Système d'osmose inverse Waterdrop G2 400 GPD" },
-      { "label": "Seuil de filtration", "value": "0,0001 µm" },
-      { "label": "Réduction TDS annoncée", "value": "Plus de 90 %" },
-      { "label": "Durée de vie indicative", "value": "Jusqu'à 2 ans" },
-      { "label": "Système de pose", "value": "Verrouillage rapide sans outil (3 secondes)" },
-      { "label": "Budget indicatif", "value": "Entre 80 € et 100 €" }
+      {
+        "label": "Type de produit",
+        "value": "Cartouche de remplacement (membrane RO uniquement)"
+      },
+      {
+        "label": "Compatibilité",
+        "value": "Système d'osmose inverse Waterdrop G2 400 GPD"
+      },
+      {
+        "label": "Seuil de filtration",
+        "value": "0,0001 µm"
+      },
+      {
+        "label": "Réduction TDS annoncée",
+        "value": "Plus de 90 %"
+      },
+      {
+        "label": "Durée de vie indicative",
+        "value": "Jusqu'à 2 ans"
+      },
+      {
+        "label": "Système de pose",
+        "value": "Verrouillage rapide sans outil (3 secondes)"
+      },
+      {
+        "label": "Budget indicatif",
+        "value": "Entre 80 € et 100 €"
+      }
     ],
     "idealProfile": "Propriétaires d'un osmoseur Waterdrop G2 400 GPD arrivant à l'échéance des 24 mois ou acheteurs vérifiant le coût de maintenance avant achat.",
     "authorSynthesis": "Une cartouche chère à l'achat unitaire mais raisonnable ramenée au mois puisqu'elle tient 2 ans. Attention à bien vérifier la référence exacte de votre bloc Waterdrop (G2 400 GPD) avant de commander.",
@@ -368,13 +431,34 @@
       "La cartouche ON TAP V incluse cible l'amélioration du goût (chlore) ainsi que la réduction de certains PFAS documentés par la marque. Son indicateur calendrier manuel reste sobre, mais il impose un minimum de rigueur pour penser à changer la cartouche à échéance."
     ],
     "specsTable": [
-      { "label": "Modèle", "value": "BRITA ON TAP V (1 filtre inclus)" },
-      { "label": "Installation", "value": "Directement sur robinet standard, sans outil" },
-      { "label": "Adaptateurs fournis", "value": "5 adaptateurs" },
-      { "label": "Sélecteur", "value": "Eau filtrée / eau non filtrée (douchette)" },
-      { "label": "Indicateur de changement", "value": "Calendrier mécanique intégré" },
-      { "label": "Substances ciblées", "value": "Chlore, goût, certains PFAS documentés par BRITA" },
-      { "label": "Budget indicatif", "value": "Entre 25 € et 45 €" }
+      {
+        "label": "Modèle",
+        "value": "BRITA ON TAP V (1 filtre inclus)"
+      },
+      {
+        "label": "Installation",
+        "value": "Directement sur robinet standard, sans outil"
+      },
+      {
+        "label": "Adaptateurs fournis",
+        "value": "5 adaptateurs"
+      },
+      {
+        "label": "Sélecteur",
+        "value": "Eau filtrée / eau non filtrée (douchette)"
+      },
+      {
+        "label": "Indicateur de changement",
+        "value": "Calendrier mécanique intégré"
+      },
+      {
+        "label": "Substances ciblées",
+        "value": "Chlore, goût, certains PFAS documentés par BRITA"
+      },
+      {
+        "label": "Budget indicatif",
+        "value": "Entre 25 € et 45 €"
+      }
     ],
     "idealProfile": "Locataire ou foyer de 1 à 3 personnes équipé d'un robinet classique cherchant une solution simple, abordable et facile à recharger.",
     "authorSynthesis": "Un classique rassurant pour débuter la filtration au robinet sans perçage. Avant de commander, vérifiez simplement que le mousseur de votre robinet se dévisse.",
@@ -467,12 +551,30 @@
       "Son levier latéral permet d'alterner instantanément entre eau du réseau et eau filtrée froide. La cible annoncée couvre le chlore, le plomb et le fluorure, ce qui en fait un candidat très solide pour un appartement ou une petite cuisine."
     ],
     "specsTable": [
-      { "label": "Modèle", "value": "Waterdrop FC-01 (finition Argent, 1 filtre inclus)" },
-      { "label": "Capacité de filtration", "value": "Jusqu'à 1 200 L" },
-      { "label": "Certifications", "value": "NSF/ANSI 42 et 372" },
-      { "label": "Substances ciblées", "value": "Chlore, plomb, fluorure et impuretés altérant le goût" },
-      { "label": "Compatibilité", "value": "Robinets standards (hors douchettes extractibles)" },
-      { "label": "Budget indicatif", "value": "Moins de 35 €" }
+      {
+        "label": "Modèle",
+        "value": "Waterdrop FC-01 (finition Argent, 1 filtre inclus)"
+      },
+      {
+        "label": "Capacité de filtration",
+        "value": "Jusqu'à 1 200 L"
+      },
+      {
+        "label": "Certifications",
+        "value": "NSF/ANSI 42 et 372"
+      },
+      {
+        "label": "Substances ciblées",
+        "value": "Chlore, plomb, fluorure et impuretés altérant le goût"
+      },
+      {
+        "label": "Compatibilité",
+        "value": "Robinets standards (hors douchettes extractibles)"
+      },
+      {
+        "label": "Budget indicatif",
+        "value": "Moins de 35 €"
+      }
     ],
     "idealProfile": "Étudiant, couple ou locataire cherchant un filtre sur robinet certifié NSF avec une grande autonomie en litres et un petit budget.",
     "authorSynthesis": "Difficile de faire plus rationnel sous 35 € : 1 200 litres d'autonomie et des certifications NSF 42/372 vérifiables, à condition d'avoir un robinet standard.",
@@ -565,12 +667,30 @@
       "Par rapport aux modèles plus volumineux, sa légèreté limite la contrainte mécanique sur les mitigeurs d'entrée de gamme fréquents en location. Comme tout filtre de robinet, son efficacité dépend du respect strict d'un usage à l'eau froide."
     ],
     "specsTable": [
-      { "label": "Modèle", "value": "Philips Water AWP3703/10 Ontap" },
-      { "label": "Technologie", "value": "Microfiltration sur robinet" },
-      { "label": "Capacité annoncée", "value": "1 000 L (1 cartouche incluse)" },
-      { "label": "Cibles principales", "value": "Chlore, sédiments et substances altérant le goût" },
-      { "label": "Installation", "value": "Sans perçage sur robinet standard" },
-      { "label": "Budget indicatif", "value": "Moins de 30 €" }
+      {
+        "label": "Modèle",
+        "value": "Philips Water AWP3703/10 Ontap"
+      },
+      {
+        "label": "Technologie",
+        "value": "Microfiltration sur robinet"
+      },
+      {
+        "label": "Capacité annoncée",
+        "value": "1 000 L (1 cartouche incluse)"
+      },
+      {
+        "label": "Cibles principales",
+        "value": "Chlore, sédiments et substances altérant le goût"
+      },
+      {
+        "label": "Installation",
+        "value": "Sans perçage sur robinet standard"
+      },
+      {
+        "label": "Budget indicatif",
+        "value": "Moins de 30 €"
+      }
     ],
     "idealProfile": "Foyer en appartement cherchant un filtre de robinet léger et abordable pour supprimer le goût de chlore et les sédiments.",
     "authorSynthesis": "Une option propre et légère sous 30 € pour améliorer le goût de l'eau au robinet. Si vous voulez pousser un cran plus loin sur la capacité et les normes NSF, comparez-le directement au Waterdrop FC-01.",
@@ -663,13 +783,34 @@
       "Avec 8,5 litres de capacité, il couvre aisément la consommation quotidienne d'un foyer familial tout en préservant les minéraux naturellement présents dans l'eau. Le seul vrai prérequis est logistique : prévoir un emplacement stable sur le plan de travail avec assez de hauteur libre pour soulever le couvercle."
     ],
     "specsTable": [
-      { "label": "Modèle", "value": "British Berkefeld Ultra Sterasyl 8,5 L (Doulton)" },
-      { "label": "Capacité", "value": "8,5 litres" },
-      { "label": "Cartouches fournies", "value": "2 cartouches Ultra Sterasyl" },
-      { "label": "Matériau du corps", "value": "Acier inoxydable" },
-      { "label": "Électricité / Plomberie", "value": "Aucune requise" },
-      { "label": "Minéraux", "value": "Conservés" },
-      { "label": "Budget indicatif", "value": "Entre 260 € et 330 €" }
+      {
+        "label": "Modèle",
+        "value": "British Berkefeld Ultra Sterasyl 8,5 L (Doulton)"
+      },
+      {
+        "label": "Capacité",
+        "value": "8,5 litres"
+      },
+      {
+        "label": "Cartouches fournies",
+        "value": "2 cartouches Ultra Sterasyl"
+      },
+      {
+        "label": "Matériau du corps",
+        "value": "Acier inoxydable"
+      },
+      {
+        "label": "Électricité / Plomberie",
+        "value": "Aucune requise"
+      },
+      {
+        "label": "Minéraux",
+        "value": "Conservés"
+      },
+      {
+        "label": "Budget indicatif",
+        "value": "Entre 260 € et 330 €"
+      }
     ],
     "idealProfile": "Famille de 3 à 5 personnes (locataire ou propriétaire) voulant une fontaine inox durable, autonome et sans travaux.",
     "authorSynthesis": "Si vous avez la place sur le comptoir et souhaitez un système par gravité éprouvé sur le long terme, le British Berkefeld 8,5 L reste la valeur sûre du rayon.",
@@ -762,13 +903,34 @@
       "Les deux cartouches Smart Carbon fournies s'appuient sur les certifications NSF/ANSI 42 et 372. Avant la mise en service, l'étape d'amorçage des cartouches au robinet reste essentielle pour chasser l'air des pores du charbon et obtenir un débit régulier."
     ],
     "specsTable": [
-      { "label": "Modèle", "value": "Phoenix Gravity 6 litres" },
-      { "label": "Capacité", "value": "6 litres" },
-      { "label": "Certifications", "value": "NSF/ANSI 42 et 372" },
-      { "label": "Cartouches incluses", "value": "2 cartouches Smart Carbon (noir)" },
-      { "label": "Matériaux", "value": "Cuves et robinet en acier inoxydable" },
-      { "label": "Installation", "value": "Sur comptoir, sans électricité ni plomberie" },
-      { "label": "Budget indicatif", "value": "Entre 170 € et 210 €" }
+      {
+        "label": "Modèle",
+        "value": "Phoenix Gravity 6 litres"
+      },
+      {
+        "label": "Capacité",
+        "value": "6 litres"
+      },
+      {
+        "label": "Certifications",
+        "value": "NSF/ANSI 42 et 372"
+      },
+      {
+        "label": "Cartouches incluses",
+        "value": "2 cartouches Smart Carbon (noir)"
+      },
+      {
+        "label": "Matériaux",
+        "value": "Cuves et robinet en acier inoxydable"
+      },
+      {
+        "label": "Installation",
+        "value": "Sur comptoir, sans électricité ni plomberie"
+      },
+      {
+        "label": "Budget indicatif",
+        "value": "Entre 170 € et 210 €"
+      }
     ],
     "idealProfile": "Solo ou couple en appartement cherchant une alternative inox à Berkey, plus compacte et mieux équipée d'origine grâce au robinet métal.",
     "authorSynthesis": "Un très bon compromis technique entre budget, compacité et finitions inox. Pour 1 à 3 personnes, le format 6 L avec robinet métal inclus coche les bonnes cases.",
@@ -796,14 +958,14 @@
     "brand": "BRITA",
     "categorySlug": "carafes-filtrantes",
     "roleBadge": "Meilleur choix matériaux sains",
-    "budgetRange": "Entre 55 € et 75 €",
+    "budgetRange": "Entre 45 € et 70 €",
     "budgetTier": "moyen",
     "installationType": "sans-percage",
     "amazonUrl": "https://link.amazon/B0cM8fiCq",
     "image": "/images/carafe-verre.webp",
     "imageAlt": "Carafe filtrante en verre transparent BRITA 2,5 L avec couvercle bleu clair sur table",
     "publishedAt": "2026-12-12",
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-17",
     "seoTitle": "Carafe en verre BRITA MAXTRA 2,5 L : avis technique 3 filtres",
     "seoDescription": "Analyse de la carafe en verre BRITA 2,5 L : 3 cartouches MAXTRA PRO Pure Performance incluses, Smart Light LED et réduction chlore/métaux/PFAS.",
     "shortSummary": "Une carafe en verre borosilicate de 2,5 L livrée avec 3 cartouches MAXTRA PRO Pure Performance et un voyant Smart Light pour éviter le contact prolongé avec le plastique.",
@@ -861,13 +1023,34 @@
       "Les cartouches Pure Performance ciblent le goût de chlore, certaines impuretés, des métaux (plomb, cuivre) et certains PFAS selon les données BRITA. L'indicateur LED Smart Light sur le couvercle rappelle le moment du changement, tandis que la cuve en verre se nettoie très facilement sans ternir."
     ],
     "specsTable": [
-      { "label": "Modèle", "value": "BRITA Carafe Filtrante en Verre MAXTRA (Bleu Clair)" },
-      { "label": "Capacité totale", "value": "2,5 L" },
-      { "label": "Matériau du pichet", "value": "Verre" },
-      { "label": "Cartouches incluses", "value": "3 cartouches MAXTRA PRO Pure Performance" },
-      { "label": "Indicateur", "value": "BRITA Smart Light LTI (LED)" },
-      { "label": "Cibles annoncées", "value": "Chlore, métaux, impuretés, certains PFAS documentés" },
-      { "label": "Budget indicatif", "value": "Entre 55 € et 75 €" }
+      {
+        "label": "Modèle",
+        "value": "BRITA Carafe Filtrante en Verre MAXTRA (Bleu Clair)"
+      },
+      {
+        "label": "Capacité totale",
+        "value": "2,5 L"
+      },
+      {
+        "label": "Matériau du pichet",
+        "value": "Verre"
+      },
+      {
+        "label": "Cartouches incluses",
+        "value": "3 cartouches MAXTRA PRO Pure Performance"
+      },
+      {
+        "label": "Indicateur",
+        "value": "BRITA Smart Light LTI (LED)"
+      },
+      {
+        "label": "Cibles annoncées",
+        "value": "Chlore, métaux, impuretés, certains PFAS documentés"
+      },
+      {
+        "label": "Budget indicatif",
+        "value": "Entre 55 € et 75 €"
+      }
     ],
     "idealProfile": "Personne seule ou couple attaché aux matériaux durables (verre sur table) qui veut une solution zéro montage.",
     "authorSynthesis": "La carafe en verre la plus aboutie pour une table de cuisine, à condition d'accepter son poids plein et le rythme de remplacement régulier des cartouches MAXTRA.",
@@ -960,13 +1143,34 @@
       "Sa certification NSF et sa conception sans BPA répondent aux attentes essentielles sur le chlore et le fluorure. En contrepartie, sa poignée en bois solide impose un nettoyage manuel soigneux et son gabarit généreux se destine davantage à une étagère de frigo ou au plan de travail qu'à un balconnet étroit."
     ],
     "specsTable": [
-      { "label": "Modèle", "value": "Waterdrop PT-04W Chubby (Blanc, poignée bois)" },
-      { "label": "Capacité totale", "value": "3,5 L" },
-      { "label": "Matériaux", "value": "Sans BPA + poignée en bois solide" },
-      { "label": "Durée de la cartouche", "value": "Jusqu'à 3 mois / 200 gallons (~757 L)" },
-      { "label": "Certification", "value": "Certifiée NSF" },
-      { "label": "Substances ciblées", "value": "Chlore, fluorure et impuretés courantes" },
-      { "label": "Budget indicatif", "value": "Moins de 30 €" }
+      {
+        "label": "Modèle",
+        "value": "Waterdrop PT-04W Chubby (Blanc, poignée bois)"
+      },
+      {
+        "label": "Capacité totale",
+        "value": "3,5 L"
+      },
+      {
+        "label": "Matériaux",
+        "value": "Sans BPA + poignée en bois solide"
+      },
+      {
+        "label": "Durée de la cartouche",
+        "value": "Jusqu'à 3 mois / 200 gallons (~757 L)"
+      },
+      {
+        "label": "Certification",
+        "value": "Certifiée NSF"
+      },
+      {
+        "label": "Substances ciblées",
+        "value": "Chlore, fluorure et impuretés courantes"
+      },
+      {
+        "label": "Budget indicatif",
+        "value": "Moins de 30 €"
+      }
     ],
     "idealProfile": "Foyer ou étudiant à budget maîtrisé voulant une grande carafe sans BPA avec un filtre qui tient 3 mois.",
     "authorSynthesis": "L'argument massue de cette Chubby, c'est son filtre 3 mois à petit prix. Si le plastique sans BPA et le lavage manuel ne vous gênent pas, son coût à l'usage est très compétitif.",
@@ -1059,12 +1263,30 @@
       "Précision importante côté HydraClair : un filtre de douche améliore le confort cutané et capillaire lié au chlore, mais il ne constitue ni un dispositif médical ni un adoucisseur d'eau entier. Avant la première douche, laissez couler l'eau chaude 2 à 3 minutes pour rincer la cartouche neuve."
     ],
     "specsTable": [
-      { "label": "Modèle", "value": "AquaBliss SF220 (Chrome)" },
-      { "label": "Type de filtration", "value": "Cartouche multi-étages remplaçable" },
-      { "label": "Durée indicative cartouche", "value": "Environ 6 mois" },
-      { "label": "Installation", "value": "Universelle sans outil (~2 minutes)" },
-      { "label": "Compatibilité", "value": "Douches standards (mitigeur / flexible / pommeau)" },
-      { "label": "Budget indicatif", "value": "Entre 45 € et 65 €" }
+      {
+        "label": "Modèle",
+        "value": "AquaBliss SF220 (Chrome)"
+      },
+      {
+        "label": "Type de filtration",
+        "value": "Cartouche multi-étages remplaçable"
+      },
+      {
+        "label": "Durée indicative cartouche",
+        "value": "Environ 6 mois"
+      },
+      {
+        "label": "Installation",
+        "value": "Universelle sans outil (~2 minutes)"
+      },
+      {
+        "label": "Compatibilité",
+        "value": "Douches standards (mitigeur / flexible / pommeau)"
+      },
+      {
+        "label": "Budget indicatif",
+        "value": "Entre 45 € et 65 €"
+      }
     ],
     "idealProfile": "Locataire ou foyer exposé à une eau de ville fortement chlorée souhaitant conserver son pommeau actuel avec une pose en 2 minutes.",
     "authorSynthesis": "Un filtre de douche universel simple et bien conçu. Pensez simplement à comparer son coût de recharge sur 18 mois avec le Philips AWP1775 livré directement avec 3 cartouches.",
@@ -1157,12 +1379,30 @@
       "Sa forme cylindrique élancée en finition chrome s'intègre plus facilement près d'un mur carrelé qu'un filtre sphérique large. Il se visse sur les raccords standards sans outil spécialisé, puis s'ouvre simplement par le corps pour remplacer la cartouche interne."
     ],
     "specsTable": [
-      { "label": "Modèle", "value": "Philips Water AWP1775 (Chrome)" },
-      { "label": "Contenu du pack", "value": "Boîtier filtre + 3 cartouches" },
-      { "label": "Capacité de filtration", "value": "50 000 L" },
-      { "label": "Réduction du chlore", "value": "Jusqu'à 99 % (donnée fabricant)" },
-      { "label": "Installation", "value": "Raccords standards 1/2 pouce, pose facile" },
-      { "label": "Budget indicatif", "value": "Entre 50 € et 80 €" }
+      {
+        "label": "Modèle",
+        "value": "Philips Water AWP1775 (Chrome)"
+      },
+      {
+        "label": "Contenu du pack",
+        "value": "Boîtier filtre + 3 cartouches"
+      },
+      {
+        "label": "Capacité de filtration",
+        "value": "50 000 L"
+      },
+      {
+        "label": "Réduction du chlore",
+        "value": "Jusqu'à 99 % (donnée fabricant)"
+      },
+      {
+        "label": "Installation",
+        "value": "Raccords standards 1/2 pouce, pose facile"
+      },
+      {
+        "label": "Budget indicatif",
+        "value": "Entre 50 € et 80 €"
+      }
     ],
     "idealProfile": "Foyer de 2 à 4 personnes cherchant un filtre de douche chromé discret avec le meilleur coût sur la durée grâce aux 3 cartouches incluses.",
     "authorSynthesis": "Entre l'AquaBliss SF220 et ce Philips AWP1775, le pack de 3 cartouches fait pencher la balance côté budget sur 2 ans, avec en plus un cylindre plus fin le long du mur.",
