@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { SITE_CONFIG } from "@/config/site";
 import { formatFrenchDate } from "@/lib/data";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
@@ -9,6 +10,10 @@ export const metadata: Metadata = {
   title: "Mentions légales — HydraClair",
   description:
     "Mentions légales du site HydraClair : édition, hébergement Cloudflare Pages, RGPD, propriété intellectuelle et mention Partenaire Amazon.",
+  robots: {
+    index: false,
+    follow: true,
+  },
   alternates: { canonical: pageUrl },
   openGraph: {
     title: "Mentions légales — HydraClair",
@@ -44,7 +49,22 @@ export default function LegalPage() {
           <p className="mt-2 text-sm leading-relaxed text-slate-700">
             Le site <strong>{SITE_CONFIG.name}</strong> ({SITE_CONFIG.productionDomain})
             est un média éditorial indépendant consacré aux systèmes de
-            filtration d&apos;eau domestique. Contact : {SITE_CONFIG.email}.
+            filtration d&apos;eau domestique, édité par{" "}
+            <strong>Nolwen Albanesi – Entrepreneur Individuel (EI)</strong>.
+          </p>
+          <p className="mt-2 text-sm leading-relaxed text-slate-700">
+            Directeur de publication : Nolwen Albanesi<br />
+            SIRET : 991 351 032 00024 (SIREN : 991 351 032)<br />
+            Domiciliation : 63500 Orbeil, France<br />
+            Contact :{" "}
+            <a href={`mailto:${SITE_CONFIG.email}`} className="font-semibold text-[#0F4C5C] hover:underline">
+              {SITE_CONFIG.email}
+            </a>{" "}
+            — ou via la{" "}
+            <Link href="/contact" className="font-semibold text-[#0F4C5C] hover:underline">
+              page Contact
+            </Link>
+            .
           </p>
         </section>
 

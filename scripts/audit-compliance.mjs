@@ -133,7 +133,9 @@ for (const file of htmlFiles) {
   }
 
   // 5. Indexability & Canonical
-  if (/content="[^"]*noindex/i.test(cleanHtml)) {
+  const isVoluntaryLegalNoindex =
+    route === "/mentions-legales" && /content="noindex,\s*follow"/i.test(cleanHtml);
+  if (!isVoluntaryLegalNoindex && /content="[^"]*noindex/i.test(cleanHtml)) {
     errors.push(`[INDEX] ${route}: page is marked noindex`);
   }
   const canonicalMatch = cleanHtml.match(/<link[^>]+rel="canonical"[^>]+href="([^"]+)"/i);
